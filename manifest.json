@@ -1,0 +1,5290 @@
+{
+  "app": "三月机",
+  "repo": "tiankong166/march7-assets-hsr",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "generatedAt": "2026-12-29T12:50:13.216Z",
+  "packs": [
+    {
+      "id": "hsr-avatars",
+      "kind": "avatar",
+      "name": "星铁 · 头像包",
+      "desc": "星穹铁道全角色 256px 高清头像（通讯录 / 智库 / 正文水晶取色）",
+      "dir": "avatars",
+      "count": 92,
+      "totalBytes": 2887224,
+      "aliases": {
+        "列车长": "帕姆"
+      },
+      "files": [
+        {
+          "path": "avatars/1000.webp",
+          "bytes": 6360,
+          "key": "帕姆",
+          "id": "1000"
+        },
+        {
+          "path": "avatars/1001.webp",
+          "bytes": 33486,
+          "key": "三月七",
+          "id": "1001"
+        },
+        {
+          "path": "avatars/1002.webp",
+          "bytes": 23494,
+          "key": "丹恒",
+          "id": "1002"
+        },
+        {
+          "path": "avatars/1003.webp",
+          "bytes": 29642,
+          "key": "姬子",
+          "id": "1003"
+        },
+        {
+          "path": "avatars/1004.webp",
+          "bytes": 23120,
+          "key": "瓦尔特",
+          "id": "1004"
+        },
+        {
+          "path": "avatars/1005.webp",
+          "bytes": 21236,
+          "key": "卡芙卡",
+          "id": "1005"
+        },
+        {
+          "path": "avatars/1006.webp",
+          "bytes": 35984,
+          "key": "银狼",
+          "id": "1006"
+        },
+        {
+          "path": "avatars/1008.webp",
+          "bytes": 24130,
+          "key": "阿兰",
+          "id": "1008"
+        },
+        {
+          "path": "avatars/1009.webp",
+          "bytes": 22880,
+          "key": "艾丝妲",
+          "id": "1009"
+        },
+        {
+          "path": "avatars/1013.webp",
+          "bytes": 30916,
+          "key": "小黑塔",
+          "id": "1013"
+        },
+        {
+          "path": "avatars/1014.webp",
+          "bytes": 30984,
+          "key": "Saber",
+          "id": "1014"
+        },
+        {
+          "path": "avatars/1015.webp",
+          "bytes": 26860,
+          "key": "Archer",
+          "id": "1015"
+        },
+        {
+          "path": "avatars/1101.webp",
+          "bytes": 29964,
+          "key": "布洛妮娅",
+          "id": "1101"
+        },
+        {
+          "path": "avatars/1102.webp",
+          "bytes": 24534,
+          "key": "希儿",
+          "id": "1102"
+        },
+        {
+          "path": "avatars/1103.webp",
+          "bytes": 28230,
+          "key": "希露瓦",
+          "id": "1103"
+        },
+        {
+          "path": "avatars/1104.webp",
+          "bytes": 27220,
+          "key": "杰帕德",
+          "id": "1104"
+        },
+        {
+          "path": "avatars/1105.webp",
+          "bytes": 25754,
+          "key": "娜塔莎",
+          "id": "1105"
+        },
+        {
+          "path": "avatars/1106.webp",
+          "bytes": 32206,
+          "key": "佩拉",
+          "id": "1106"
+        },
+        {
+          "path": "avatars/1107.webp",
+          "bytes": 25600,
+          "key": "克拉拉",
+          "id": "1107"
+        },
+        {
+          "path": "avatars/1108.webp",
+          "bytes": 29514,
+          "key": "桑博",
+          "id": "1108"
+        },
+        {
+          "path": "avatars/1109.webp",
+          "bytes": 29316,
+          "key": "虎克",
+          "id": "1109"
+        },
+        {
+          "path": "avatars/1110.webp",
+          "bytes": 28242,
+          "key": "玲可",
+          "id": "1110"
+        },
+        {
+          "path": "avatars/1111.webp",
+          "bytes": 29096,
+          "key": "卢卡",
+          "id": "1111"
+        },
+        {
+          "path": "avatars/1112.webp",
+          "bytes": 34502,
+          "key": "托帕&账账",
+          "id": "1112"
+        },
+        {
+          "path": "avatars/1201.webp",
+          "bytes": 27080,
+          "key": "青雀",
+          "id": "1201"
+        },
+        {
+          "path": "avatars/1202.webp",
+          "bytes": 29156,
+          "key": "停云",
+          "id": "1202"
+        },
+        {
+          "path": "avatars/1203.webp",
+          "bytes": 26280,
+          "key": "罗刹",
+          "id": "1203"
+        },
+        {
+          "path": "avatars/1204.webp",
+          "bytes": 35494,
+          "key": "景元",
+          "id": "1204"
+        },
+        {
+          "path": "avatars/1205.webp",
+          "bytes": 25554,
+          "key": "刃",
+          "id": "1205"
+        },
+        {
+          "path": "avatars/1206.webp",
+          "bytes": 31426,
+          "key": "素裳",
+          "id": "1206"
+        },
+        {
+          "path": "avatars/1207.webp",
+          "bytes": 26984,
+          "key": "驭空",
+          "id": "1207"
+        },
+        {
+          "path": "avatars/1208.webp",
+          "bytes": 36270,
+          "key": "符玄",
+          "id": "1208"
+        },
+        {
+          "path": "avatars/1209.webp",
+          "bytes": 28108,
+          "key": "彦卿",
+          "id": "1209"
+        },
+        {
+          "path": "avatars/1210.webp",
+          "bytes": 33344,
+          "key": "桂乃芬",
+          "id": "1210"
+        },
+        {
+          "path": "avatars/1211.webp",
+          "bytes": 28512,
+          "key": "白露",
+          "id": "1211"
+        },
+        {
+          "path": "avatars/1212.webp",
+          "bytes": 32558,
+          "key": "镜流",
+          "id": "1212"
+        },
+        {
+          "path": "avatars/1213.webp",
+          "bytes": 24886,
+          "key": "丹恒·饮月",
+          "id": "1213"
+        },
+        {
+          "path": "avatars/1214.webp",
+          "bytes": 28032,
+          "key": "雪衣",
+          "id": "1214"
+        },
+        {
+          "path": "avatars/1215.webp",
+          "bytes": 26644,
+          "key": "寒鸦",
+          "id": "1215"
+        },
+        {
+          "path": "avatars/1217.webp",
+          "bytes": 32540,
+          "key": "藿藿",
+          "id": "1217"
+        },
+        {
+          "path": "avatars/1218.webp",
+          "bytes": 32530,
+          "key": "椒丘",
+          "id": "1218"
+        },
+        {
+          "path": "avatars/1220.webp",
+          "bytes": 43534,
+          "key": "飞霄",
+          "id": "1220"
+        },
+        {
+          "path": "avatars/1221.webp",
+          "bytes": 36524,
+          "key": "云璃",
+          "id": "1221"
+        },
+        {
+          "path": "avatars/1222.webp",
+          "bytes": 28978,
+          "key": "灵砂",
+          "id": "1222"
+        },
+        {
+          "path": "avatars/1223.webp",
+          "bytes": 29910,
+          "key": "貊泽",
+          "id": "1223"
+        },
+        {
+          "path": "avatars/1224.webp",
+          "bytes": 37024,
+          "key": "三月七·巡猎",
+          "id": "1224"
+        },
+        {
+          "path": "avatars/1225.webp",
+          "bytes": 35400,
+          "key": "忘归人",
+          "id": "1225"
+        },
+        {
+          "path": "avatars/1301.webp",
+          "bytes": 27674,
+          "key": "加拉赫",
+          "id": "1301"
+        },
+        {
+          "path": "avatars/1302.webp",
+          "bytes": 30448,
+          "key": "银枝",
+          "id": "1302"
+        },
+        {
+          "path": "avatars/1303.webp",
+          "bytes": 28106,
+          "key": "阮·梅",
+          "id": "1303"
+        },
+        {
+          "path": "avatars/1304.webp",
+          "bytes": 29586,
+          "key": "砂金",
+          "id": "1304"
+        },
+        {
+          "path": "avatars/1305.webp",
+          "bytes": 26564,
+          "key": "真理医生",
+          "id": "1305"
+        },
+        {
+          "path": "avatars/1306.webp",
+          "bytes": 34392,
+          "key": "花火",
+          "id": "1306"
+        },
+        {
+          "path": "avatars/1307.webp",
+          "bytes": 33278,
+          "key": "黑天鹅",
+          "id": "1307"
+        },
+        {
+          "path": "avatars/1308.webp",
+          "bytes": 35172,
+          "key": "黄泉",
+          "id": "1308"
+        },
+        {
+          "path": "avatars/1309.webp",
+          "bytes": 32718,
+          "key": "知更鸟",
+          "id": "1309"
+        },
+        {
+          "path": "avatars/1310.webp",
+          "bytes": 39460,
+          "key": "流萤",
+          "id": "1310"
+        },
+        {
+          "path": "avatars/1312.webp",
+          "bytes": 28872,
+          "key": "米沙",
+          "id": "1312"
+        },
+        {
+          "path": "avatars/1313.webp",
+          "bytes": 40210,
+          "key": "星期日",
+          "id": "1313"
+        },
+        {
+          "path": "avatars/1314.webp",
+          "bytes": 37558,
+          "key": "翡翠",
+          "id": "1314"
+        },
+        {
+          "path": "avatars/1315.webp",
+          "bytes": 32966,
+          "key": "波提欧",
+          "id": "1315"
+        },
+        {
+          "path": "avatars/1317.webp",
+          "bytes": 41558,
+          "key": "乱破",
+          "id": "1317"
+        },
+        {
+          "path": "avatars/1321.webp",
+          "bytes": 32722,
+          "key": "大丽花",
+          "id": "1321"
+        },
+        {
+          "path": "avatars/1401.webp",
+          "bytes": 35002,
+          "key": "黑塔",
+          "id": "1401"
+        },
+        {
+          "path": "avatars/1402.webp",
+          "bytes": 34992,
+          "key": "阿格莱雅",
+          "id": "1402"
+        },
+        {
+          "path": "avatars/1403.webp",
+          "bytes": 35952,
+          "key": "缇宝",
+          "id": "1403"
+        },
+        {
+          "path": "avatars/1404.webp",
+          "bytes": 33404,
+          "key": "万敌",
+          "id": "1404"
+        },
+        {
+          "path": "avatars/1405.webp",
+          "bytes": 37064,
+          "key": "那刻夏",
+          "id": "1405"
+        },
+        {
+          "path": "avatars/1406.webp",
+          "bytes": 40504,
+          "key": "赛飞儿",
+          "id": "1406"
+        },
+        {
+          "path": "avatars/1407.webp",
+          "bytes": 28932,
+          "key": "遐蝶",
+          "id": "1407"
+        },
+        {
+          "path": "avatars/1408.webp",
+          "bytes": 29332,
+          "key": "白厄",
+          "id": "1408"
+        },
+        {
+          "path": "avatars/1409.webp",
+          "bytes": 39770,
+          "key": "风堇",
+          "id": "1409"
+        },
+        {
+          "path": "avatars/1410.webp",
+          "bytes": 32112,
+          "key": "海瑟音",
+          "id": "1410"
+        },
+        {
+          "path": "avatars/1412.webp",
+          "bytes": 36460,
+          "key": "刻律德菈",
+          "id": "1412"
+        },
+        {
+          "path": "avatars/1413.webp",
+          "bytes": 32494,
+          "key": "长夜月",
+          "id": "1413"
+        },
+        {
+          "path": "avatars/1414.webp",
+          "bytes": 26222,
+          "key": "丹恒·腾荒",
+          "id": "1414"
+        },
+        {
+          "path": "avatars/1415.webp",
+          "bytes": 41092,
+          "key": "昔涟",
+          "id": "1415"
+        },
+        {
+          "path": "avatars/1501.webp",
+          "bytes": 35468,
+          "key": "火花",
+          "id": "1501"
+        },
+        {
+          "path": "avatars/1502.webp",
+          "bytes": 35786,
+          "key": "爻光",
+          "id": "1502"
+        },
+        {
+          "path": "avatars/1503.webp",
+          "bytes": 40544,
+          "key": "真珠",
+          "id": "1503"
+        },
+        {
+          "path": "avatars/1504.webp",
+          "bytes": 31870,
+          "key": "不死途",
+          "id": "1504"
+        },
+        {
+          "path": "avatars/1505.webp",
+          "bytes": 35360,
+          "key": "绯英",
+          "id": "1505"
+        },
+        {
+          "path": "avatars/1506.webp",
+          "bytes": 37912,
+          "key": "银狼LV.999",
+          "id": "1506"
+        },
+        {
+          "path": "avatars/1507.webp",
+          "bytes": 33738,
+          "key": "千冶·刃",
+          "id": "1507"
+        },
+        {
+          "path": "avatars/1508.webp",
+          "bytes": 32128,
+          "key": "远坂凛",
+          "id": "1508"
+        },
+        {
+          "path": "avatars/1509.webp",
+          "bytes": 27596,
+          "key": "吉尔伽美什",
+          "id": "1509"
+        },
+        {
+          "path": "avatars/1510.webp",
+          "bytes": 34490,
+          "key": "姬子·启行",
+          "id": "1510"
+        },
+        {
+          "path": "avatars/1511.webp",
+          "bytes": 39474,
+          "key": "星神★阿哈",
+          "id": "1511"
+        },
+        {
+          "path": "avatars/1512.webp",
+          "bytes": 37676,
+          "key": "知更鸟·晴歌",
+          "id": "1512"
+        },
+        {
+          "path": "avatars/1513.webp",
+          "bytes": 28770,
+          "key": "砂金·戏浪",
+          "id": "1513"
+        },
+        {
+          "path": "avatars/8001.webp",
+          "bytes": 24366,
+          "key": "穹",
+          "id": "8001"
+        },
+        {
+          "path": "avatars/8002.webp",
+          "bytes": 27392,
+          "key": "星",
+          "id": "8002"
+        }
+      ]
+    },
+    {
+      "id": "hsr-lightcones",
+      "kind": "lightcone",
+      "name": "星铁 · 光锥包",
+      "desc": "星穹铁道 600px 高清光锥插画（智库光锥墙与角色详情页）",
+      "dir": "lightcones",
+      "count": 147,
+      "totalBytes": 16171828,
+      "byChar": {
+        "姬子": "银河铁道之夜",
+        "瓦尔特": "以世界之名",
+        "卡芙卡": "只需等待",
+        "银狼": "雨一直下",
+        "Saber": "没有回报的加冕",
+        "Archer": "理想燃烧的地狱",
+        "布洛妮娅": "但战斗还未结束",
+        "希儿": "于夜色中",
+        "杰帕德": "制胜的瞬间",
+        "克拉拉": "无可取代的东西",
+        "托帕": "烦恼着，幸福着",
+        "罗刹": "棺的回响",
+        "景元": "拂晓之前",
+        "刃": "到不了的彼岸",
+        "符玄": "她已闭上双眼",
+        "彦卿": "如泥酣眠",
+        "白露": "时节不居",
+        "镜流": "此身为剑",
+        "丹恒": "比阳光更明亮的",
+        "藿藿": "惊魂夜",
+        "椒丘": "那无数个春天",
+        "飞霄": "我将，巡征追猎",
+        "云璃": "落日时起舞",
+        "灵砂": "唯有香如故",
+        "忘归人": "长路终有归途",
+        "银枝": "片刻，留在眼底",
+        "阮·梅": "镜中故我",
+        "砂金": "命运从未公平",
+        "真理医生": "纯粹思维的洗礼",
+        "花火": "游戏尘寰",
+        "黑天鹅": "重塑时光之忆",
+        "黄泉": "行于流逝的岸",
+        "知更鸟": "夜色流光溢彩",
+        "流萤": "梦应归于何处",
+        "星期日": "回到大地的飞行",
+        "翡翠": "偏偏希望无价",
+        "波提欧": "驶向第二次生命",
+        "乱破": "忍法帖•缭乱破魔",
+        "大丽花": "勿忘她的火焰",
+        "黑塔": "向着不可追问处",
+        "阿格莱雅": "将光阴织成黄金",
+        "缇宝": "如果时间是一朵花",
+        "万敌": "血火啊，燃烧前路",
+        "那刻夏": "生命当付之一炬",
+        "赛飞儿": "谎言在风中飘扬",
+        "遐蝶": "让告别，更美一些",
+        "白厄": "黎明恰如此燃烧",
+        "风堇": "愿虹光永驻天空",
+        "海瑟音": "海洋为何而歌",
+        "刻律德菈": "金血铭刻的时代",
+        "长夜月": "致长夜的星光",
+        "昔涟": "爱如此刻永恒",
+        "火花": "花花世界迷人眼",
+        "爻光": "当她决定看见",
+        "真珠": "献给明日的色彩",
+        "不死途": "一场谎言的终幕",
+        "绯英": "邂逅于下一个花季",
+        "远坂凛": "星火悄然闪耀",
+        "吉尔伽美什": "所见即我",
+        "阿哈": "当第一声「阿哈」响起",
+        "三月七": "余生的第一天",
+        "星": "向着地平线的终点",
+        "穹": "向着地平线的终点",
+        "娜塔莎": "一场术后对话",
+        "佩拉": "晚安与睡颜",
+        "虎克": "鼹鼠党欢迎你",
+        "桑博": "猎物的视线",
+        "希露瓦": "别让世界静下来",
+        "素裳": "论剑",
+        "艾丝妲": "与行星相会",
+        "阿兰": "秘密誓心",
+        "卢卡": "决心如汗珠般闪耀",
+        "桂乃芬": "点个关注吧！",
+        "雪衣": "在蓝天下",
+        "寒鸦": "重返幽冥",
+        "停云": "镂月裁云之意",
+        "青雀": "今日亦是和平的一日",
+        "驭空": "过往未来",
+        "玲可": "暖夜不会漫长",
+        "加拉赫": "何物为真",
+        "米沙": "铭记于心的约定",
+        "貊泽": "黑夜如影随行",
+        "雷卡": "梦的蒙太奇",
+        "帕姆": "早餐的仪式感",
+        "螺丝咕姆": "后会有期",
+        "可可利亚": "记忆中的模样"
+      },
+      "files": [
+        {
+          "path": "lightcones/23000.webp",
+          "bytes": 103610,
+          "key": "银河铁道之夜",
+          "id": "23000",
+          "rarity": 5,
+          "route": "姬子"
+        },
+        {
+          "path": "lightcones/23001.webp",
+          "bytes": 97102,
+          "key": "于夜色中",
+          "id": "23001",
+          "rarity": 5,
+          "route": "希儿"
+        },
+        {
+          "path": "lightcones/23002.webp",
+          "bytes": 86526,
+          "key": "无可取代的东西",
+          "id": "23002",
+          "rarity": 5,
+          "route": "克拉拉"
+        },
+        {
+          "path": "lightcones/23003.webp",
+          "bytes": 97484,
+          "key": "但战斗还未结束",
+          "id": "23003",
+          "rarity": 5,
+          "route": "布洛妮娅"
+        },
+        {
+          "path": "lightcones/23004.webp",
+          "bytes": 107206,
+          "key": "以世界之名",
+          "id": "23004",
+          "rarity": 5,
+          "route": "瓦尔特"
+        },
+        {
+          "path": "lightcones/23005.webp",
+          "bytes": 111654,
+          "key": "制胜的瞬间",
+          "id": "23005",
+          "rarity": 5,
+          "route": "杰帕德"
+        },
+        {
+          "path": "lightcones/23006.webp",
+          "bytes": 75210,
+          "key": "只需等待",
+          "id": "23006",
+          "rarity": 5,
+          "route": "卡芙卡"
+        },
+        {
+          "path": "lightcones/23007.webp",
+          "bytes": 95068,
+          "key": "雨一直下",
+          "id": "23007",
+          "rarity": 5,
+          "route": "银狼"
+        },
+        {
+          "path": "lightcones/23008.webp",
+          "bytes": 117712,
+          "key": "棺的回响",
+          "id": "23008",
+          "rarity": 5,
+          "route": "罗刹"
+        },
+        {
+          "path": "lightcones/23009.webp",
+          "bytes": 86740,
+          "key": "到不了的彼岸",
+          "id": "23009",
+          "rarity": 5,
+          "route": "刃"
+        },
+        {
+          "path": "lightcones/23010.webp",
+          "bytes": 105438,
+          "key": "拂晓之前",
+          "id": "23010",
+          "rarity": 5,
+          "route": "景元"
+        },
+        {
+          "path": "lightcones/23011.webp",
+          "bytes": 100110,
+          "key": "她已闭上双眼",
+          "id": "23011",
+          "rarity": 5,
+          "route": "符玄"
+        },
+        {
+          "path": "lightcones/23012.webp",
+          "bytes": 81290,
+          "key": "如泥酣眠",
+          "id": "23012",
+          "rarity": 5,
+          "route": "彦卿"
+        },
+        {
+          "path": "lightcones/23013.webp",
+          "bytes": 102178,
+          "key": "时节不居",
+          "id": "23013",
+          "rarity": 5,
+          "route": "白露"
+        },
+        {
+          "path": "lightcones/23014.webp",
+          "bytes": 110230,
+          "key": "此身为剑",
+          "id": "23014",
+          "rarity": 5,
+          "route": "镜流"
+        },
+        {
+          "path": "lightcones/23015.webp",
+          "bytes": 96796,
+          "key": "比阳光更明亮的",
+          "id": "23015",
+          "rarity": 5,
+          "route": "丹恒"
+        },
+        {
+          "path": "lightcones/23016.webp",
+          "bytes": 115696,
+          "key": "烦恼着，幸福着",
+          "id": "23016",
+          "rarity": 5,
+          "route": "托帕"
+        },
+        {
+          "path": "lightcones/23017.webp",
+          "bytes": 104546,
+          "key": "惊魂夜",
+          "id": "23017",
+          "rarity": 5,
+          "route": "藿藿"
+        },
+        {
+          "path": "lightcones/23018.webp",
+          "bytes": 121002,
+          "key": "片刻，留在眼底",
+          "id": "23018",
+          "rarity": 5,
+          "route": "银枝"
+        },
+        {
+          "path": "lightcones/23019.webp",
+          "bytes": 110820,
+          "key": "镜中故我",
+          "id": "23019",
+          "rarity": 5,
+          "route": "阮·梅"
+        },
+        {
+          "path": "lightcones/23020.webp",
+          "bytes": 90574,
+          "key": "纯粹思维的洗礼",
+          "id": "23020",
+          "rarity": 5,
+          "route": "真理医生"
+        },
+        {
+          "path": "lightcones/23021.webp",
+          "bytes": 103318,
+          "key": "游戏尘寰",
+          "id": "23021",
+          "rarity": 5,
+          "route": "花火"
+        },
+        {
+          "path": "lightcones/23022.webp",
+          "bytes": 115206,
+          "key": "重塑时光之忆",
+          "id": "23022",
+          "rarity": 5,
+          "route": "黑天鹅"
+        },
+        {
+          "path": "lightcones/23023.webp",
+          "bytes": 129708,
+          "key": "命运从未公平",
+          "id": "23023",
+          "rarity": 5,
+          "route": "砂金"
+        },
+        {
+          "path": "lightcones/23024.webp",
+          "bytes": 112058,
+          "key": "行于流逝的岸",
+          "id": "23024",
+          "rarity": 5,
+          "route": "黄泉"
+        },
+        {
+          "path": "lightcones/23025.webp",
+          "bytes": 90284,
+          "key": "梦应归于何处",
+          "id": "23025",
+          "rarity": 5,
+          "route": "流萤"
+        },
+        {
+          "path": "lightcones/23026.webp",
+          "bytes": 112730,
+          "key": "夜色流光溢彩",
+          "id": "23026",
+          "rarity": 5,
+          "route": "知更鸟"
+        },
+        {
+          "path": "lightcones/23027.webp",
+          "bytes": 93822,
+          "key": "驶向第二次生命",
+          "id": "23027",
+          "rarity": 5,
+          "route": "波提欧"
+        },
+        {
+          "path": "lightcones/23028.webp",
+          "bytes": 112640,
+          "key": "偏偏希望无价",
+          "id": "23028",
+          "rarity": 5,
+          "route": "翡翠"
+        },
+        {
+          "path": "lightcones/23029.webp",
+          "bytes": 111418,
+          "key": "那无数个春天",
+          "id": "23029",
+          "rarity": 5,
+          "route": "椒丘"
+        },
+        {
+          "path": "lightcones/23030.webp",
+          "bytes": 101040,
+          "key": "落日时起舞",
+          "id": "23030",
+          "rarity": 5,
+          "route": "云璃"
+        },
+        {
+          "path": "lightcones/23031.webp",
+          "bytes": 118350,
+          "key": "我将，巡征追猎",
+          "id": "23031",
+          "rarity": 5,
+          "route": "飞霄"
+        },
+        {
+          "path": "lightcones/23032.webp",
+          "bytes": 106530,
+          "key": "唯有香如故",
+          "id": "23032",
+          "rarity": 5,
+          "route": "灵砂"
+        },
+        {
+          "path": "lightcones/23033.webp",
+          "bytes": 122550,
+          "key": "忍法帖•缭乱破魔",
+          "id": "23033",
+          "rarity": 5,
+          "route": "乱破"
+        },
+        {
+          "path": "lightcones/23034.webp",
+          "bytes": 108072,
+          "key": "回到大地的飞行",
+          "id": "23034",
+          "rarity": 5,
+          "route": "星期日"
+        },
+        {
+          "path": "lightcones/23035.webp",
+          "bytes": 124558,
+          "key": "长路终有归途",
+          "id": "23035",
+          "rarity": 5,
+          "route": "忘归人"
+        },
+        {
+          "path": "lightcones/23036.webp",
+          "bytes": 104234,
+          "key": "将光阴织成黄金",
+          "id": "23036",
+          "rarity": 5,
+          "route": "阿格莱雅"
+        },
+        {
+          "path": "lightcones/23037.webp",
+          "bytes": 104276,
+          "key": "向着不可追问处",
+          "id": "23037",
+          "rarity": 5,
+          "route": "黑塔"
+        },
+        {
+          "path": "lightcones/23038.webp",
+          "bytes": 132182,
+          "key": "如果时间是一朵花",
+          "id": "23038",
+          "rarity": 5,
+          "route": "缇宝"
+        },
+        {
+          "path": "lightcones/23039.webp",
+          "bytes": 122160,
+          "key": "血火啊，燃烧前路",
+          "id": "23039",
+          "rarity": 5,
+          "route": "万敌"
+        },
+        {
+          "path": "lightcones/23040.webp",
+          "bytes": 124796,
+          "key": "让告别，更美一些",
+          "id": "23040",
+          "rarity": 5,
+          "route": "遐蝶"
+        },
+        {
+          "path": "lightcones/23041.webp",
+          "bytes": 109194,
+          "key": "生命当付之一炬",
+          "id": "23041",
+          "rarity": 5,
+          "route": "那刻夏"
+        },
+        {
+          "path": "lightcones/23042.webp",
+          "bytes": 124716,
+          "key": "愿虹光永驻天空",
+          "id": "23042",
+          "rarity": 5,
+          "route": "风堇"
+        },
+        {
+          "path": "lightcones/23043.webp",
+          "bytes": 123764,
+          "key": "谎言在风中飘扬",
+          "id": "23043",
+          "rarity": 5,
+          "route": "赛飞儿"
+        },
+        {
+          "path": "lightcones/23044.webp",
+          "bytes": 148516,
+          "key": "黎明恰如此燃烧",
+          "id": "23044",
+          "rarity": 5,
+          "route": "白厄"
+        },
+        {
+          "path": "lightcones/23045.webp",
+          "bytes": 81880,
+          "key": "没有回报的加冕",
+          "id": "23045",
+          "rarity": 5,
+          "route": "Saber"
+        },
+        {
+          "path": "lightcones/23046.webp",
+          "bytes": 109346,
+          "key": "理想燃烧的地狱",
+          "id": "23046",
+          "rarity": 5,
+          "route": "Archer"
+        },
+        {
+          "path": "lightcones/23047.webp",
+          "bytes": 122512,
+          "key": "海洋为何而歌",
+          "id": "23047",
+          "rarity": 5,
+          "route": "海瑟音"
+        },
+        {
+          "path": "lightcones/23048.webp",
+          "bytes": 139504,
+          "key": "金血铭刻的时代",
+          "id": "23048",
+          "rarity": 5,
+          "route": "刻律德菈"
+        },
+        {
+          "path": "lightcones/23049.webp",
+          "bytes": 102498,
+          "key": "致长夜的星光",
+          "id": "23049",
+          "rarity": 5,
+          "route": "长夜月"
+        },
+        {
+          "path": "lightcones/23050.webp",
+          "bytes": 115506,
+          "key": "勿忘她的火焰",
+          "id": "23050",
+          "rarity": 5,
+          "route": "大丽花"
+        },
+        {
+          "path": "lightcones/23051.webp",
+          "bytes": 121482,
+          "key": "纵然山河万程",
+          "id": "23051",
+          "rarity": 5,
+          "route": "丹恒"
+        },
+        {
+          "path": "lightcones/23052.webp",
+          "bytes": 85816,
+          "key": "爱如此刻永恒",
+          "id": "23052",
+          "rarity": 5,
+          "route": "昔涟"
+        },
+        {
+          "path": "lightcones/23053.webp",
+          "bytes": 150556,
+          "key": "花花世界迷人眼",
+          "id": "23053",
+          "rarity": 5,
+          "route": "火花"
+        },
+        {
+          "path": "lightcones/23054.webp",
+          "bytes": 125102,
+          "key": "当她决定看见",
+          "id": "23054",
+          "rarity": 5,
+          "route": "爻光"
+        },
+        {
+          "path": "lightcones/23055.webp",
+          "bytes": 125228,
+          "key": "献给明日的色彩",
+          "id": "23055",
+          "rarity": 5,
+          "route": "真珠"
+        },
+        {
+          "path": "lightcones/23056.webp",
+          "bytes": 108620,
+          "key": "一场谎言的终幕",
+          "id": "23056",
+          "rarity": 5,
+          "route": "不死途"
+        },
+        {
+          "path": "lightcones/23057.webp",
+          "bytes": 135628,
+          "key": "欢迎来到银河城",
+          "id": "23057",
+          "rarity": 5,
+          "route": "银狼"
+        },
+        {
+          "path": "lightcones/23058.webp",
+          "bytes": 100976,
+          "key": "邂逅于下一个花季",
+          "id": "23058",
+          "rarity": 5,
+          "route": "绯英"
+        },
+        {
+          "path": "lightcones/23059.webp",
+          "bytes": 118700,
+          "key": "灼尽炼狱的新骸",
+          "id": "23059",
+          "rarity": 5,
+          "route": "刃"
+        },
+        {
+          "path": "lightcones/23060.webp",
+          "bytes": 152032,
+          "key": "当一颗星照亮夜空",
+          "id": "23060",
+          "rarity": 5,
+          "route": "姬子"
+        },
+        {
+          "path": "lightcones/23061.webp",
+          "bytes": 97164,
+          "key": "星火悄然闪耀",
+          "id": "23061",
+          "rarity": 5,
+          "route": "远坂凛"
+        },
+        {
+          "path": "lightcones/23062.webp",
+          "bytes": 73396,
+          "key": "所见即我",
+          "id": "23062",
+          "rarity": 5,
+          "route": "吉尔伽美什"
+        },
+        {
+          "path": "lightcones/23063.webp",
+          "bytes": 119542,
+          "key": "你将起身歌唱",
+          "id": "23063",
+          "rarity": 5,
+          "route": "知更鸟"
+        },
+        {
+          "path": "lightcones/23064.webp",
+          "bytes": 132144,
+          "key": "向浪花掷下盛夏",
+          "id": "23064",
+          "rarity": 5,
+          "route": "砂金"
+        },
+        {
+          "path": "lightcones/23065.webp",
+          "bytes": 118758,
+          "key": "当第一声「阿哈」响起",
+          "id": "23065",
+          "rarity": 5,
+          "route": "阿哈"
+        },
+        {
+          "path": "lightcones/24000.webp",
+          "bytes": 160302,
+          "key": "记一位星神的陨落",
+          "id": "24000",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24001.webp",
+          "bytes": 120912,
+          "key": "星海巡航",
+          "id": "24001",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24002.webp",
+          "bytes": 198290,
+          "key": "记忆的质料",
+          "id": "24002",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24003.webp",
+          "bytes": 115272,
+          "key": "孤独的疗愈",
+          "id": "24003",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24004.webp",
+          "bytes": 160582,
+          "key": "不息的演算",
+          "id": "24004",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24005.webp",
+          "bytes": 172898,
+          "key": "记忆永不落幕",
+          "id": "24005",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/24006.webp",
+          "bytes": 110212,
+          "key": "欢愉满溢祝福",
+          "id": "24006",
+          "rarity": 5,
+          "route": ""
+        },
+        {
+          "path": "lightcones/21000.webp",
+          "bytes": 88014,
+          "key": "一场术后对话",
+          "id": "21000",
+          "rarity": 4,
+          "route": "娜塔莎"
+        },
+        {
+          "path": "lightcones/21001.webp",
+          "bytes": 90396,
+          "key": "晚安与睡颜",
+          "id": "21001",
+          "rarity": 4,
+          "route": "佩拉"
+        },
+        {
+          "path": "lightcones/21002.webp",
+          "bytes": 114616,
+          "key": "余生的第一天",
+          "id": "21002",
+          "rarity": 4,
+          "route": "三月七"
+        },
+        {
+          "path": "lightcones/21003.webp",
+          "bytes": 72300,
+          "key": "唯有沉默",
+          "id": "21003",
+          "rarity": 4,
+          "route": "丹恒"
+        },
+        {
+          "path": "lightcones/21004.webp",
+          "bytes": 100590,
+          "key": "记忆中的模样",
+          "id": "21004",
+          "rarity": 4,
+          "route": "布洛妮娅,可可利亚"
+        },
+        {
+          "path": "lightcones/21005.webp",
+          "bytes": 73738,
+          "key": "鼹鼠党欢迎你",
+          "id": "21005",
+          "rarity": 4,
+          "route": "虎克"
+        },
+        {
+          "path": "lightcones/21006.webp",
+          "bytes": 107572,
+          "key": "「我」的诞生",
+          "id": "21006",
+          "rarity": 4,
+          "route": "黑塔"
+        },
+        {
+          "path": "lightcones/21007.webp",
+          "bytes": 95706,
+          "key": "同一种心情",
+          "id": "21007",
+          "rarity": 4,
+          "route": "克拉拉,娜塔莎"
+        },
+        {
+          "path": "lightcones/21008.webp",
+          "bytes": 85558,
+          "key": "猎物的视线",
+          "id": "21008",
+          "rarity": 4,
+          "route": "桑博"
+        },
+        {
+          "path": "lightcones/21009.webp",
+          "bytes": 82872,
+          "key": "朗道的选择",
+          "id": "21009",
+          "rarity": 4,
+          "route": "希露瓦,杰帕德"
+        },
+        {
+          "path": "lightcones/21010.webp",
+          "bytes": 116390,
+          "key": "论剑",
+          "id": "21010",
+          "rarity": 4,
+          "route": "素裳"
+        },
+        {
+          "path": "lightcones/21011.webp",
+          "bytes": 81120,
+          "key": "与行星相会",
+          "id": "21011",
+          "rarity": 4,
+          "route": "艾丝妲"
+        },
+        {
+          "path": "lightcones/21012.webp",
+          "bytes": 78532,
+          "key": "秘密誓心",
+          "id": "21012",
+          "rarity": 4,
+          "route": "阿兰"
+        },
+        {
+          "path": "lightcones/21013.webp",
+          "bytes": 115282,
+          "key": "别让世界静下来",
+          "id": "21013",
+          "rarity": 4,
+          "route": "希露瓦"
+        },
+        {
+          "path": "lightcones/21014.webp",
+          "bytes": 115482,
+          "key": "此时恰好",
+          "id": "21014",
+          "rarity": 4,
+          "route": "罗刹"
+        },
+        {
+          "path": "lightcones/21015.webp",
+          "bytes": 74082,
+          "key": "决心如汗珠般闪耀",
+          "id": "21015",
+          "rarity": 4,
+          "route": "卢卡"
+        },
+        {
+          "path": "lightcones/21016.webp",
+          "bytes": 100274,
+          "key": "宇宙市场趋势",
+          "id": "21016",
+          "rarity": 4,
+          "route": "托帕"
+        },
+        {
+          "path": "lightcones/21017.webp",
+          "bytes": 109996,
+          "key": "点个关注吧！",
+          "id": "21017",
+          "rarity": 4,
+          "route": "桂乃芬,素裳"
+        },
+        {
+          "path": "lightcones/21018.webp",
+          "bytes": 112370,
+          "key": "舞！舞！舞！",
+          "id": "21018",
+          "rarity": 4,
+          "route": "虎克,克拉拉"
+        },
+        {
+          "path": "lightcones/21019.webp",
+          "bytes": 126192,
+          "key": "在蓝天下",
+          "id": "21019",
+          "rarity": 4,
+          "route": "雪衣,寒鸦"
+        },
+        {
+          "path": "lightcones/21020.webp",
+          "bytes": 123786,
+          "key": "天才们的休憩",
+          "id": "21020",
+          "rarity": 4,
+          "route": "阮·梅,黑塔,螺丝咕姆"
+        },
+        {
+          "path": "lightcones/21021.webp",
+          "bytes": 85536,
+          "key": "等价交换",
+          "id": "21021",
+          "rarity": 4,
+          "route": "白露,停云"
+        },
+        {
+          "path": "lightcones/21022.webp",
+          "bytes": 73354,
+          "key": "延长记号",
+          "id": "21022",
+          "rarity": 4,
+          "route": "卡芙卡"
+        },
+        {
+          "path": "lightcones/21023.webp",
+          "bytes": 72078,
+          "key": "我们是地火",
+          "id": "21023",
+          "rarity": 4,
+          "route": "希儿"
+        },
+        {
+          "path": "lightcones/21024.webp",
+          "bytes": 111658,
+          "key": "春水初生",
+          "id": "21024",
+          "rarity": 4,
+          "route": "彦卿"
+        },
+        {
+          "path": "lightcones/21025.webp",
+          "bytes": 100968,
+          "key": "过往未来",
+          "id": "21025",
+          "rarity": 4,
+          "route": "驭空"
+        },
+        {
+          "path": "lightcones/21026.webp",
+          "bytes": 85214,
+          "key": "汪！散步时间！",
+          "id": "21026",
+          "rarity": 4,
+          "route": "艾丝妲"
+        },
+        {
+          "path": "lightcones/21027.webp",
+          "bytes": 127744,
+          "key": "早餐的仪式感",
+          "id": "21027",
+          "rarity": 4,
+          "route": "帕姆"
+        },
+        {
+          "path": "lightcones/21028.webp",
+          "bytes": 110774,
+          "key": "暖夜不会漫长",
+          "id": "21028",
+          "rarity": 4,
+          "route": "玲可,佩拉"
+        },
+        {
+          "path": "lightcones/21029.webp",
+          "bytes": 125114,
+          "key": "后会有期",
+          "id": "21029",
+          "rarity": 4,
+          "route": "银狼,螺丝咕姆"
+        },
+        {
+          "path": "lightcones/21030.webp",
+          "bytes": 110774,
+          "key": "这就是我啦！",
+          "id": "21030",
+          "rarity": 4,
+          "route": "三月七,姬子"
+        },
+        {
+          "path": "lightcones/21031.webp",
+          "bytes": 93866,
+          "key": "重返幽冥",
+          "id": "21031",
+          "rarity": 4,
+          "route": "寒鸦,雪衣"
+        },
+        {
+          "path": "lightcones/21032.webp",
+          "bytes": 87554,
+          "key": "镂月裁云之意",
+          "id": "21032",
+          "rarity": 4,
+          "route": "停云"
+        },
+        {
+          "path": "lightcones/21033.webp",
+          "bytes": 94318,
+          "key": "无处可逃",
+          "id": "21033",
+          "rarity": 4,
+          "route": "丹恒,刃"
+        },
+        {
+          "path": "lightcones/21034.webp",
+          "bytes": 111892,
+          "key": "今日亦是和平的一日",
+          "id": "21034",
+          "rarity": 4,
+          "route": "青雀,符玄"
+        },
+        {
+          "path": "lightcones/21035.webp",
+          "bytes": 95098,
+          "key": "何物为真",
+          "id": "21035",
+          "rarity": 4,
+          "route": "加拉赫"
+        },
+        {
+          "path": "lightcones/21036.webp",
+          "bytes": 104472,
+          "key": "美梦小镇大冒险",
+          "id": "21036",
+          "rarity": 4,
+          "route": "钟表小子,米沙"
+        },
+        {
+          "path": "lightcones/21037.webp",
+          "bytes": 65292,
+          "key": "最后的赢家",
+          "id": "21037",
+          "rarity": 4,
+          "route": "砂金,真理医生"
+        },
+        {
+          "path": "lightcones/21038.webp",
+          "bytes": 119442,
+          "key": "在火的远处",
+          "id": "21038",
+          "rarity": 4,
+          "route": "流萤"
+        },
+        {
+          "path": "lightcones/21039.webp",
+          "bytes": 69774,
+          "key": "织造命运之线",
+          "id": "21039",
+          "rarity": 4,
+          "route": "黑天鹅,流萤"
+        },
+        {
+          "path": "lightcones/21040.webp",
+          "bytes": 100434,
+          "key": "银河沦陷日",
+          "id": "21040",
+          "rarity": 4,
+          "route": "阮·梅"
+        },
+        {
+          "path": "lightcones/21041.webp",
+          "bytes": 121578,
+          "key": "好戏开演",
+          "id": "21041",
+          "rarity": 4,
+          "route": "花火"
+        },
+        {
+          "path": "lightcones/21042.webp",
+          "bytes": 85672,
+          "key": "铭记于心的约定",
+          "id": "21042",
+          "rarity": 4,
+          "route": "米沙"
+        },
+        {
+          "path": "lightcones/21043.webp",
+          "bytes": 111156,
+          "key": "两个人的演唱会",
+          "id": "21043",
+          "rarity": 4,
+          "route": "星期日,知更鸟"
+        },
+        {
+          "path": "lightcones/21044.webp",
+          "bytes": 104474,
+          "key": "无边曼舞",
+          "id": "21044",
+          "rarity": 4,
+          "route": "黄泉,黑天鹅"
+        },
+        {
+          "path": "lightcones/21045.webp",
+          "bytes": 77490,
+          "key": "谐乐静默之后",
+          "id": "21045",
+          "rarity": 4,
+          "route": "星期日"
+        },
+        {
+          "path": "lightcones/21046.webp",
+          "bytes": 124372,
+          "key": "芳华待灼",
+          "id": "21046",
+          "rarity": 4,
+          "route": "三月七"
+        },
+        {
+          "path": "lightcones/21047.webp",
+          "bytes": 83458,
+          "key": "黑夜如影随行",
+          "id": "21047",
+          "rarity": 4,
+          "route": "貊泽"
+        },
+        {
+          "path": "lightcones/21048.webp",
+          "bytes": 122814,
+          "key": "梦的蒙太奇",
+          "id": "21048",
+          "rarity": 4,
+          "route": "雷卡"
+        },
+        {
+          "path": "lightcones/21050.webp",
+          "bytes": 124358,
+          "key": "胜利只在朝夕间",
+          "id": "21050",
+          "rarity": 4,
+          "route": "白厄,万敌"
+        },
+        {
+          "path": "lightcones/21051.webp",
+          "bytes": 115094,
+          "key": "天才们的问候",
+          "id": "21051",
+          "rarity": 4,
+          "route": "黑塔,阮·梅"
+        },
+        {
+          "path": "lightcones/21052.webp",
+          "bytes": 94772,
+          "key": "多流汗，少流泪",
+          "id": "21052",
+          "rarity": 4,
+          "route": "飞霄"
+        },
+        {
+          "path": "lightcones/21053.webp",
+          "bytes": 103624,
+          "key": "愿旅途永远坦然",
+          "id": "21053",
+          "rarity": 4,
+          "route": "砂金"
+        },
+        {
+          "path": "lightcones/21054.webp",
+          "bytes": 128320,
+          "key": "故事的下一页",
+          "id": "21054",
+          "rarity": 4,
+          "route": "昔涟"
+        },
+        {
+          "path": "lightcones/21055.webp",
+          "bytes": 133324,
+          "key": "直到明天的明天",
+          "id": "21055",
+          "rarity": 4,
+          "route": "缇宝"
+        },
+        {
+          "path": "lightcones/21056.webp",
+          "bytes": 104920,
+          "key": "追逐风的时候",
+          "id": "21056",
+          "rarity": 4,
+          "route": "赛飞儿"
+        },
+        {
+          "path": "lightcones/21057.webp",
+          "bytes": 146246,
+          "key": "花儿不会忘记",
+          "id": "21057",
+          "rarity": 4,
+          "route": "遐蝶"
+        },
+        {
+          "path": "lightcones/21058.webp",
+          "bytes": 120872,
+          "key": "一行往日的血",
+          "id": "21058",
+          "rarity": 4,
+          "route": "万敌"
+        },
+        {
+          "path": "lightcones/21060.webp",
+          "bytes": 110524,
+          "key": "氤氲麦香的梦",
+          "id": "21060",
+          "rarity": 4,
+          "route": "白厄"
+        },
+        {
+          "path": "lightcones/21061.webp",
+          "bytes": 115686,
+          "key": "假日浴场大冒险",
+          "id": "21061",
+          "rarity": 4,
+          "route": "风堇"
+        },
+        {
+          "path": "lightcones/21062.webp",
+          "bytes": 106202,
+          "key": "于那终点再见",
+          "id": "21062",
+          "rarity": 4,
+          "route": "那刻夏"
+        },
+        {
+          "path": "lightcones/21064.webp",
+          "bytes": 107414,
+          "key": "菇菇嘎嘎历险记",
+          "id": "21064",
+          "rarity": 4,
+          "route": "火花"
+        },
+        {
+          "path": "lightcones/21065.webp",
+          "bytes": 114266,
+          "key": "今日好手气",
+          "id": "21065",
+          "rarity": 4,
+          "route": "符玄,爻光"
+        },
+        {
+          "path": "lightcones/21066.webp",
+          "bytes": 126272,
+          "key": "放个短假",
+          "id": "21066",
+          "rarity": 4,
+          "route": "托帕,真珠"
+        },
+        {
+          "path": "lightcones/22000.webp",
+          "bytes": 109720,
+          "key": "新手任务开始前",
+          "id": "22000",
+          "rarity": 4,
+          "route": "银狼"
+        },
+        {
+          "path": "lightcones/22001.webp",
+          "bytes": 106968,
+          "key": "嘿，我在这儿",
+          "id": "22001",
+          "rarity": 4,
+          "route": "桂乃芬,藿藿,素裳"
+        },
+        {
+          "path": "lightcones/22002.webp",
+          "bytes": 110078,
+          "key": "为了明日的旅途",
+          "id": "22002",
+          "rarity": 4,
+          "route": "米沙"
+        },
+        {
+          "path": "lightcones/22003.webp",
+          "bytes": 162538,
+          "key": "忍事录•音律狩猎",
+          "id": "22003",
+          "rarity": 4,
+          "route": "乱破,知更鸟,波提欧"
+        },
+        {
+          "path": "lightcones/22004.webp",
+          "bytes": 143644,
+          "key": "宇宙大生意",
+          "id": "22004",
+          "rarity": 4,
+          "route": "帕姆"
+        },
+        {
+          "path": "lightcones/22005.webp",
+          "bytes": 136714,
+          "key": "永远的迷境饭",
+          "id": "22005",
+          "rarity": 4,
+          "route": "昔涟"
+        },
+        {
+          "path": "lightcones/22006.webp",
+          "bytes": 91594,
+          "key": "飞向粉色的明天",
+          "id": "22006",
+          "rarity": 4,
+          "route": "昔涟"
+        },
+        {
+          "path": "lightcones/22007.webp",
+          "bytes": 123650,
+          "key": "未来，有我们一起",
+          "id": "22007",
+          "rarity": 4,
+          "route": "星,穹,三月七"
+        },
+        {
+          "path": "lightcones/22008.webp",
+          "bytes": 116936,
+          "key": "向着地平线的终点",
+          "id": "22008",
+          "rarity": 4,
+          "route": "星,穹"
+        },
+        {
+          "path": "lightcones/22009.webp",
+          "bytes": 128882,
+          "key": "在世界尽头相会吧！",
+          "id": "22009",
+          "rarity": 4,
+          "route": "星,穹,阿哈"
+        }
+      ]
+    },
+    {
+      "id": "hsr-emotes",
+      "kind": "emote",
+      "name": "星铁 · 表情包",
+      "desc": "星穹铁道官方聊天表情（含帕姆动态表情，下载后聊天抽屉即刻可用）",
+      "dir": "emotes",
+      "count": 473,
+      "totalBytes": 15953279,
+      "order": [
+        "帕姆",
+        "三月七",
+        "帕姆驾到",
+        "漫游测试篇",
+        "跃迁测试篇",
+        "短信表情",
+        "丹恒",
+        "姬子",
+        "瓦尔特",
+        "银狼",
+        "杰帕德",
+        "垃圾桶",
+        "玫瑰",
+        "于长夜重返大地",
+        "仙骸有终",
+        "假如在午夜入梦",
+        "再创世的凯歌",
+        "再见匹诺康尼",
+        "冬梦激醒",
+        "在第八日启程",
+        "在黎明升起时坠落",
+        "天镜映劫尘",
+        "展馆第4弹",
+        "展馆第5弹",
+        "庸与神的冠冕",
+        "明霄竞武试锋芒",
+        "毗乃昆尼末法世记",
+        "狂热奔向深渊",
+        "献给破晓的失控",
+        "碧羽飞黄射天狼",
+        "等醒来再哭泣",
+        "记忆是梦的开场白",
+        "走过安眠地的花丛",
+        "迷离幻夜谈",
+        "门扉之启王座之终",
+        "鸣笛于归寂之时",
+        "满月是神不在的时间",
+        "月升之前与兽共舞"
+      ],
+      "cats": {
+        "三月七": [
+          "三月七-助威",
+          "三月七-吃糖",
+          "三月七-唱歌",
+          "三月七-大哭",
+          "三月七-委屈",
+          "三月七-害羞",
+          "三月七-尬笑",
+          "三月七-度假",
+          "三月七-开心",
+          "三月七-拍照",
+          "三月七-无语",
+          "三月七-比心",
+          "三月七-犯困",
+          "三月七-生日",
+          "三月七-生气",
+          "三月七-眨眼",
+          "三月七-购物"
+        ],
+        "丹恒": [
+          "丹恒-沉默"
+        ],
+        "于长夜重返大地": [
+          "于长夜重返大地-01-无语",
+          "于长夜重返大地-02",
+          "于长夜重返大地-03",
+          "于长夜重返大地-04-大哭",
+          "于长夜重返大地-05",
+          "于长夜重返大地-06-疑惑",
+          "于长夜重返大地-07",
+          "于长夜重返大地-08-得意",
+          "于长夜重返大地-09-开心",
+          "于长夜重返大地-10-微笑",
+          "于长夜重返大地-11-眨眼",
+          "于长夜重返大地-12-爱心",
+          "于长夜重返大地-13",
+          "于长夜重返大地-14",
+          "于长夜重返大地-15",
+          "于长夜重返大地-16-干饭"
+        ],
+        "仙骸有终": [
+          "仙骸有终-01-惬意",
+          "仙骸有终-02-嘘",
+          "仙骸有终-03-兴奋",
+          "仙骸有终-04",
+          "仙骸有终-05-生气",
+          "仙骸有终-06",
+          "仙骸有终-07",
+          "仙骸有终-08",
+          "仙骸有终-09-加油",
+          "仙骸有终-10-兴奋",
+          "仙骸有终-11-大哭",
+          "仙骸有终-12",
+          "仙骸有终-13",
+          "仙骸有终-14",
+          "仙骸有终-15-犯困",
+          "仙骸有终-16-唱歌"
+        ],
+        "假如在午夜入梦": [
+          "假如在午夜入梦-01-唱歌",
+          "假如在午夜入梦-02-爱心",
+          "假如在午夜入梦-03",
+          "假如在午夜入梦-04",
+          "假如在午夜入梦-05",
+          "假如在午夜入梦-06",
+          "假如在午夜入梦-07-生气",
+          "假如在午夜入梦-08",
+          "假如在午夜入梦-09-庆祝",
+          "假如在午夜入梦-10",
+          "假如在午夜入梦-11-开心",
+          "假如在午夜入梦-12",
+          "假如在午夜入梦-13-点赞",
+          "假如在午夜入梦-14-点赞",
+          "假如在午夜入梦-15-疑惑",
+          "假如在午夜入梦-16-干杯"
+        ],
+        "再创世的凯歌": [
+          "再创世的凯歌-01",
+          "再创世的凯歌-02",
+          "再创世的凯歌-03-疑惑",
+          "再创世的凯歌-04",
+          "再创世的凯歌-05-惬意",
+          "再创世的凯歌-06-生气",
+          "再创世的凯歌-07",
+          "再创世的凯歌-08-微笑",
+          "再创世的凯歌-09",
+          "再创世的凯歌-10",
+          "再创世的凯歌-11",
+          "再创世的凯歌-12",
+          "再创世的凯歌-13-生气",
+          "再创世的凯歌-14-疑惑",
+          "再创世的凯歌-15-开心",
+          "再创世的凯歌-16-大哭"
+        ],
+        "再见匹诺康尼": [
+          "再见匹诺康尼-01-微笑",
+          "再见匹诺康尼-02-惊讶",
+          "再见匹诺康尼-03-微笑",
+          "再见匹诺康尼-04",
+          "再见匹诺康尼-05-眨眼",
+          "再见匹诺康尼-06-爱心",
+          "再见匹诺康尼-07",
+          "再见匹诺康尼-08-送花",
+          "再见匹诺康尼-09-睡觉",
+          "再见匹诺康尼-10",
+          "再见匹诺康尼-11",
+          "再见匹诺康尼-12",
+          "再见匹诺康尼-13-庆祝",
+          "再见匹诺康尼-14-生气",
+          "再见匹诺康尼-15-疑惑",
+          "再见匹诺康尼-16-睡觉"
+        ],
+        "冬梦激醒": [
+          "冬梦激醒-01",
+          "冬梦激醒-02-震惊",
+          "冬梦激醒-03",
+          "冬梦激醒-04-助威",
+          "冬梦激醒-05-无语",
+          "冬梦激醒-06",
+          "冬梦激醒-07",
+          "冬梦激醒-08",
+          "冬梦激醒-09",
+          "冬梦激醒-10-庆祝",
+          "冬梦激醒-11",
+          "冬梦激醒-12",
+          "冬梦激醒-13",
+          "冬梦激醒-14-干饭",
+          "冬梦激醒-15",
+          "冬梦激醒-16-开心"
+        ],
+        "在第八日启程": [
+          "在第八日启程-01-开心",
+          "在第八日启程-02",
+          "在第八日启程-03-生气",
+          "在第八日启程-04",
+          "在第八日启程-05",
+          "在第八日启程-06-微笑",
+          "在第八日启程-07-惊讶",
+          "在第八日启程-08",
+          "在第八日启程-09",
+          "在第八日启程-10-星星眼",
+          "在第八日启程-11",
+          "在第八日启程-12",
+          "在第八日启程-13",
+          "在第八日启程-14-送花",
+          "在第八日启程-15",
+          "在第八日启程-16-干饭"
+        ],
+        "在黎明升起时坠落": [
+          "在黎明升起时坠落-01-疑惑",
+          "在黎明升起时坠落-02-挥手",
+          "在黎明升起时坠落-03-惊讶",
+          "在黎明升起时坠落-04-喝饮料",
+          "在黎明升起时坠落-05-大哭",
+          "在黎明升起时坠落-06-开心",
+          "在黎明升起时坠落-07-睡觉",
+          "在黎明升起时坠落-08",
+          "在黎明升起时坠落-09",
+          "在黎明升起时坠落-10-爱心",
+          "在黎明升起时坠落-11",
+          "在黎明升起时坠落-12",
+          "在黎明升起时坠落-13-无语",
+          "在黎明升起时坠落-14-干饭",
+          "在黎明升起时坠落-15",
+          "在黎明升起时坠落-16-生气"
+        ],
+        "垃圾桶": [
+          "垃圾桶-点赞"
+        ],
+        "天镜映劫尘": [
+          "天镜映劫尘-01",
+          "天镜映劫尘-02",
+          "天镜映劫尘-03",
+          "天镜映劫尘-04-无语",
+          "天镜映劫尘-05",
+          "天镜映劫尘-06",
+          "天镜映劫尘-07",
+          "天镜映劫尘-08-生气",
+          "天镜映劫尘-09-委屈",
+          "天镜映劫尘-10-大哭",
+          "天镜映劫尘-11-干饭",
+          "天镜映劫尘-12-委屈",
+          "天镜映劫尘-13-购物",
+          "天镜映劫尘-14",
+          "天镜映劫尘-15",
+          "天镜映劫尘-16"
+        ],
+        "姬子": [
+          "姬子-微笑"
+        ],
+        "展馆第4弹": [
+          "展馆第4弹-01-开枪",
+          "展馆第4弹-02-生气",
+          "展馆第4弹-03-犯困",
+          "展馆第4弹-04-无语",
+          "展馆第4弹-05-喝茶",
+          "展馆第4弹-06",
+          "展馆第4弹-07-写字",
+          "展馆第4弹-08-微笑",
+          "展馆第4弹-09-点赞",
+          "展馆第4弹-10",
+          "展馆第4弹-11",
+          "展馆第4弹-12-喝饮料",
+          "展馆第4弹-13-震惊",
+          "展馆第4弹-14-爱心",
+          "展馆第4弹-15-崩溃",
+          "展馆第4弹-16"
+        ],
+        "展馆第5弹": [
+          "展馆第5弹-01-晕",
+          "展馆第5弹-02-震惊",
+          "展馆第5弹-03-大笑",
+          "展馆第5弹-04-生气",
+          "展馆第5弹-05",
+          "展馆第5弹-06-疑惑",
+          "展馆第5弹-07-星星眼",
+          "展馆第5弹-08-生气",
+          "展馆第5弹-09-无语",
+          "展馆第5弹-10-睡觉",
+          "展馆第5弹-11-干饭",
+          "展馆第5弹-12-爱心",
+          "展馆第5弹-13",
+          "展馆第5弹-14-大哭",
+          "展馆第5弹-15-累趴",
+          "展馆第5弹-16"
+        ],
+        "帕姆": [
+          "帕姆-含泪点赞",
+          "帕姆-天使",
+          "帕姆-干饭",
+          "帕姆-惊喜",
+          "帕姆-惬意",
+          "帕姆-打扫",
+          "帕姆-打招呼",
+          "帕姆-晕了",
+          "帕姆-生气",
+          "帕姆-疑惑",
+          "帕姆-确认",
+          "帕姆-累趴",
+          "帕姆-讲课",
+          "帕姆-调查",
+          "帕姆-道歉",
+          "帕姆-震惊"
+        ],
+        "帕姆驾到": [
+          "帕姆驾到-01-拜年",
+          "帕姆驾到-02-放鞭炮",
+          "帕姆驾到-03-红包",
+          "帕姆驾到-04-点鞭炮",
+          "帕姆驾到-05-干饭",
+          "帕姆驾到-06-发财",
+          "帕姆驾到-07-送福",
+          "帕姆驾到-08",
+          "帕姆驾到-09",
+          "帕姆驾到-10-惊喜",
+          "帕姆驾到-11-微笑",
+          "帕姆驾到-12-晕",
+          "帕姆驾到-13-年夜饭",
+          "帕姆驾到-14",
+          "帕姆驾到-15",
+          "帕姆驾到-16"
+        ],
+        "庸与神的冠冕": [
+          "庸与神的冠冕-01",
+          "庸与神的冠冕-02",
+          "庸与神的冠冕-03-疑惑",
+          "庸与神的冠冕-04-无语",
+          "庸与神的冠冕-05",
+          "庸与神的冠冕-06",
+          "庸与神的冠冕-07",
+          "庸与神的冠冕-08-石化",
+          "庸与神的冠冕-09-生气",
+          "庸与神的冠冕-10",
+          "庸与神的冠冕-11-震惊",
+          "庸与神的冠冕-12-喝饮料",
+          "庸与神的冠冕-13-卖萌",
+          "庸与神的冠冕-14",
+          "庸与神的冠冕-15-惬意",
+          "庸与神的冠冕-16"
+        ],
+        "明霄竞武试锋芒": [
+          "明霄竞武试锋芒-01-开心",
+          "明霄竞武试锋芒-02",
+          "明霄竞武试锋芒-03-委屈",
+          "明霄竞武试锋芒-04-生气",
+          "明霄竞武试锋芒-05-眨眼",
+          "明霄竞武试锋芒-06",
+          "明霄竞武试锋芒-07",
+          "明霄竞武试锋芒-08-点赞",
+          "明霄竞武试锋芒-09-兴奋",
+          "明霄竞武试锋芒-10-疑惑",
+          "明霄竞武试锋芒-11-疲惫",
+          "明霄竞武试锋芒-12-大哭",
+          "明霄竞武试锋芒-13-干饭",
+          "明霄竞武试锋芒-14",
+          "明霄竞武试锋芒-15-委屈",
+          "明霄竞武试锋芒-16"
+        ],
+        "月升之前与兽共舞": [
+          "月升之前与兽共舞-01-疑惑",
+          "月升之前与兽共舞-02-吃糖",
+          "月升之前与兽共舞-03-微笑",
+          "月升之前与兽共舞-04-慌张",
+          "月升之前与兽共舞-05-慌张",
+          "月升之前与兽共舞-06-庆祝",
+          "月升之前与兽共舞-07-助威",
+          "月升之前与兽共舞-08-开心"
+        ],
+        "杰帕德": [
+          "杰帕德-干杯"
+        ],
+        "毗乃昆尼末法世记": [
+          "毗乃昆尼末法世记-01",
+          "毗乃昆尼末法世记-02-大哭",
+          "毗乃昆尼末法世记-03",
+          "毗乃昆尼末法世记-04",
+          "毗乃昆尼末法世记-05-开心",
+          "毗乃昆尼末法世记-06",
+          "毗乃昆尼末法世记-07-干饭",
+          "毗乃昆尼末法世记-08",
+          "毗乃昆尼末法世记-09",
+          "毗乃昆尼末法世记-10",
+          "毗乃昆尼末法世记-11",
+          "毗乃昆尼末法世记-12",
+          "毗乃昆尼末法世记-13-生气",
+          "毗乃昆尼末法世记-14",
+          "毗乃昆尼末法世记-15",
+          "毗乃昆尼末法世记-16-震惊"
+        ],
+        "满月是神不在的时间": [
+          "满月是神不在的时间-01-震惊",
+          "满月是神不在的时间-02-开心",
+          "满月是神不在的时间-03",
+          "满月是神不在的时间-04",
+          "满月是神不在的时间-05",
+          "满月是神不在的时间-06-大哭",
+          "满月是神不在的时间-07-开心",
+          "满月是神不在的时间-08",
+          "满月是神不在的时间-15-得意",
+          "满月是神不在的时间-16"
+        ],
+        "漫游测试篇": [
+          "漫游测试篇-03-俏皮",
+          "漫游测试篇-04-兴奋",
+          "漫游测试篇-05-大哭",
+          "漫游测试篇-06-擦汗",
+          "漫游测试篇-08-疑惑",
+          "漫游测试篇-09-挥手",
+          "漫游测试篇-10-平静",
+          "漫游测试篇-12-比OK",
+          "漫游测试篇-13-抱抱",
+          "漫游测试篇-14",
+          "漫游测试篇-15-摇铃",
+          "漫游测试篇-16"
+        ],
+        "狂热奔向深渊": [
+          "狂热奔向深渊-01",
+          "狂热奔向深渊-02-委屈",
+          "狂热奔向深渊-03",
+          "狂热奔向深渊-04",
+          "狂热奔向深渊-05",
+          "狂热奔向深渊-06",
+          "狂热奔向深渊-07-喝饮料",
+          "狂热奔向深渊-08-兴奋",
+          "狂热奔向深渊-09-无奈",
+          "狂热奔向深渊-10",
+          "狂热奔向深渊-11-干饭",
+          "狂热奔向深渊-12",
+          "狂热奔向深渊-13-挥手",
+          "狂热奔向深渊-14",
+          "狂热奔向深渊-15",
+          "狂热奔向深渊-16-冷汗"
+        ],
+        "献给破晓的失控": [
+          "献给破晓的失控-01",
+          "献给破晓的失控-02-泡泡糖",
+          "献给破晓的失控-03",
+          "献给破晓的失控-04-震惊",
+          "献给破晓的失控-05-眨眼",
+          "献给破晓的失控-06-点赞",
+          "献给破晓的失控-07-生气",
+          "献给破晓的失控-08-疑惑",
+          "献给破晓的失控-09",
+          "献给破晓的失控-10",
+          "献给破晓的失控-11-冷汗",
+          "献给破晓的失控-12",
+          "献给破晓的失控-13",
+          "献给破晓的失控-14-惊讶",
+          "献给破晓的失控-15-疑惑",
+          "献给破晓的失控-16"
+        ],
+        "玫瑰": [
+          "玫瑰-送花"
+        ],
+        "瓦尔特": [
+          "瓦尔特-惬意"
+        ],
+        "短信表情": [
+          "短信表情-不屑",
+          "短信表情-捂肚子",
+          "短信表情-红妆"
+        ],
+        "碧羽飞黄射天狼": [
+          "碧羽飞黄射天狼-01-惊讶",
+          "碧羽飞黄射天狼-02",
+          "碧羽飞黄射天狼-03-生气",
+          "碧羽飞黄射天狼-04",
+          "碧羽飞黄射天狼-05-惬意",
+          "碧羽飞黄射天狼-06",
+          "碧羽飞黄射天狼-07-微笑",
+          "碧羽飞黄射天狼-08-点赞",
+          "碧羽飞黄射天狼-09-无语",
+          "碧羽飞黄射天狼-10-震惊",
+          "碧羽飞黄射天狼-11",
+          "碧羽飞黄射天狼-12-生气",
+          "碧羽飞黄射天狼-13-冷汗",
+          "碧羽飞黄射天狼-14-睡觉",
+          "碧羽飞黄射天狼-15-生气",
+          "碧羽飞黄射天狼-16-唱歌"
+        ],
+        "等醒来再哭泣": [
+          "等醒来再哭泣-01-唱歌",
+          "等醒来再哭泣-02-开心",
+          "等醒来再哭泣-03-惊讶",
+          "等醒来再哭泣-04",
+          "等醒来再哭泣-05-震惊",
+          "等醒来再哭泣-06",
+          "等醒来再哭泣-07-无语",
+          "等醒来再哭泣-08-点赞",
+          "等醒来再哭泣-09",
+          "等醒来再哭泣-10",
+          "等醒来再哭泣-11",
+          "等醒来再哭泣-12",
+          "等醒来再哭泣-13-开心",
+          "等醒来再哭泣-14-得意",
+          "等醒来再哭泣-15-生日",
+          "等醒来再哭泣-16"
+        ],
+        "记忆是梦的开场白": [
+          "记忆是梦的开场白-01",
+          "记忆是梦的开场白-02",
+          "记忆是梦的开场白-03",
+          "记忆是梦的开场白-04-眨眼",
+          "记忆是梦的开场白-05",
+          "记忆是梦的开场白-06-星星眼",
+          "记忆是梦的开场白-07-生气",
+          "记忆是梦的开场白-08",
+          "记忆是梦的开场白-09",
+          "记忆是梦的开场白-10-眨眼",
+          "记忆是梦的开场白-11-干饭",
+          "记忆是梦的开场白-12",
+          "记忆是梦的开场白-13-唱歌",
+          "记忆是梦的开场白-14-惊讶",
+          "记忆是梦的开场白-15",
+          "记忆是梦的开场白-16"
+        ],
+        "走过安眠地的花丛": [
+          "走过安眠地的花丛-01-微笑",
+          "走过安眠地的花丛-02",
+          "走过安眠地的花丛-03",
+          "走过安眠地的花丛-04",
+          "走过安眠地的花丛-05",
+          "走过安眠地的花丛-06",
+          "走过安眠地的花丛-07-疑惑",
+          "走过安眠地的花丛-08",
+          "走过安眠地的花丛-09-委屈",
+          "走过安眠地的花丛-10-抱抱",
+          "走过安眠地的花丛-11",
+          "走过安眠地的花丛-12-开心",
+          "走过安眠地的花丛-13-大哭",
+          "走过安眠地的花丛-14",
+          "走过安眠地的花丛-15",
+          "走过安眠地的花丛-16-生气"
+        ],
+        "跃迁测试篇": [
+          "跃迁测试篇-01-睡觉",
+          "跃迁测试篇-02",
+          "跃迁测试篇-03-干饭",
+          "跃迁测试篇-04-生气",
+          "跃迁测试篇-05-拔剑",
+          "跃迁测试篇-06",
+          "跃迁测试篇-07",
+          "跃迁测试篇-08-送花",
+          "跃迁测试篇-09",
+          "跃迁测试篇-10-爱心",
+          "跃迁测试篇-11-晕",
+          "跃迁测试篇-12-喝饮料",
+          "跃迁测试篇-13",
+          "跃迁测试篇-14-震惊",
+          "跃迁测试篇-15-吃瓜",
+          "跃迁测试篇-16"
+        ],
+        "迷离幻夜谈": [
+          "迷离幻夜谈-01-大哭",
+          "迷离幻夜谈-02",
+          "迷离幻夜谈-03-慌张",
+          "迷离幻夜谈-04-委屈",
+          "迷离幻夜谈-05",
+          "迷离幻夜谈-06",
+          "迷离幻夜谈-07",
+          "迷离幻夜谈-08-微笑",
+          "迷离幻夜谈-09-生气",
+          "迷离幻夜谈-10-无语",
+          "迷离幻夜谈-11",
+          "迷离幻夜谈-12",
+          "迷离幻夜谈-13",
+          "迷离幻夜谈-14",
+          "迷离幻夜谈-15-震惊",
+          "迷离幻夜谈-16"
+        ],
+        "银狼": [
+          "银狼-泡泡糖"
+        ],
+        "门扉之启王座之终": [
+          "门扉之启王座之终-01-惊讶",
+          "门扉之启王座之终-02-兴奋",
+          "门扉之启王座之终-03-睡觉",
+          "门扉之启王座之终-04",
+          "门扉之启王座之终-05-慌张",
+          "门扉之启王座之终-06-疑惑",
+          "门扉之启王座之终-07-生气",
+          "门扉之启王座之终-08-冷汗",
+          "门扉之启王座之终-09",
+          "门扉之启王座之终-10-无语",
+          "门扉之启王座之终-11-爱心",
+          "门扉之启王座之终-12-开心",
+          "门扉之启王座之终-13-星星眼",
+          "门扉之启王座之终-14-震惊",
+          "门扉之启王座之终-15",
+          "门扉之启王座之终-16-无语"
+        ],
+        "鸣笛于归寂之时": [
+          "鸣笛于归寂之时-01-微笑",
+          "鸣笛于归寂之时-02",
+          "鸣笛于归寂之时-03-开心",
+          "鸣笛于归寂之时-04-喝饮料",
+          "鸣笛于归寂之时-05",
+          "鸣笛于归寂之时-06",
+          "鸣笛于归寂之时-07",
+          "鸣笛于归寂之时-08-比OK",
+          "鸣笛于归寂之时-09-开心",
+          "鸣笛于归寂之时-10",
+          "鸣笛于归寂之时-11",
+          "鸣笛于归寂之时-12",
+          "鸣笛于归寂之时-13",
+          "鸣笛于归寂之时-14",
+          "鸣笛于归寂之时-15-喝饮料",
+          "鸣笛于归寂之时-16"
+        ]
+      },
+      "files": [
+        {
+          "path": "emotes/三月七-助威.webp",
+          "bytes": 28920,
+          "key": "三月七-助威",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-吃糖.webp",
+          "bytes": 24252,
+          "key": "三月七-吃糖",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-唱歌.webp",
+          "bytes": 23924,
+          "key": "三月七-唱歌",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-大哭.webp",
+          "bytes": 24330,
+          "key": "三月七-大哭",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-委屈.webp",
+          "bytes": 19868,
+          "key": "三月七-委屈",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-害羞.webp",
+          "bytes": 23040,
+          "key": "三月七-害羞",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-尬笑.webp",
+          "bytes": 23676,
+          "key": "三月七-尬笑",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-度假.webp",
+          "bytes": 27544,
+          "key": "三月七-度假",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-开心.webp",
+          "bytes": 25504,
+          "key": "三月七-开心",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-拍照.webp",
+          "bytes": 22758,
+          "key": "三月七-拍照",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-无语.webp",
+          "bytes": 25438,
+          "key": "三月七-无语",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-比心.webp",
+          "bytes": 22304,
+          "key": "三月七-比心",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-犯困.webp",
+          "bytes": 23694,
+          "key": "三月七-犯困",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-生日.webp",
+          "bytes": 26614,
+          "key": "三月七-生日",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-生气.webp",
+          "bytes": 23702,
+          "key": "三月七-生气",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-眨眼.webp",
+          "bytes": 22368,
+          "key": "三月七-眨眼",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/三月七-购物.webp",
+          "bytes": 25234,
+          "key": "三月七-购物",
+          "cat": "三月七"
+        },
+        {
+          "path": "emotes/丹恒-沉默.webp",
+          "bytes": 20362,
+          "key": "丹恒-沉默",
+          "cat": "丹恒"
+        },
+        {
+          "path": "emotes/于长夜重返大地-01-无语.webp",
+          "bytes": 22948,
+          "key": "于长夜重返大地-01-无语",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-02.webp",
+          "bytes": 25618,
+          "key": "于长夜重返大地-02",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-03.webp",
+          "bytes": 24220,
+          "key": "于长夜重返大地-03",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-04-大哭.webp",
+          "bytes": 22680,
+          "key": "于长夜重返大地-04-大哭",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-05.webp",
+          "bytes": 20042,
+          "key": "于长夜重返大地-05",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-06-疑惑.webp",
+          "bytes": 23676,
+          "key": "于长夜重返大地-06-疑惑",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-07.webp",
+          "bytes": 19678,
+          "key": "于长夜重返大地-07",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-08-得意.webp",
+          "bytes": 19908,
+          "key": "于长夜重返大地-08-得意",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-09-开心.webp",
+          "bytes": 27642,
+          "key": "于长夜重返大地-09-开心",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-10-微笑.webp",
+          "bytes": 28480,
+          "key": "于长夜重返大地-10-微笑",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-11-眨眼.webp",
+          "bytes": 27236,
+          "key": "于长夜重返大地-11-眨眼",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-12-爱心.webp",
+          "bytes": 27346,
+          "key": "于长夜重返大地-12-爱心",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-13.webp",
+          "bytes": 22430,
+          "key": "于长夜重返大地-13",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-14.webp",
+          "bytes": 19130,
+          "key": "于长夜重返大地-14",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-15.webp",
+          "bytes": 25704,
+          "key": "于长夜重返大地-15",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/于长夜重返大地-16-干饭.webp",
+          "bytes": 26070,
+          "key": "于长夜重返大地-16-干饭",
+          "cat": "于长夜重返大地"
+        },
+        {
+          "path": "emotes/仙骸有终-01-惬意.webp",
+          "bytes": 26930,
+          "key": "仙骸有终-01-惬意",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-02-嘘.webp",
+          "bytes": 24078,
+          "key": "仙骸有终-02-嘘",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-03-兴奋.webp",
+          "bytes": 29694,
+          "key": "仙骸有终-03-兴奋",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-04.webp",
+          "bytes": 25568,
+          "key": "仙骸有终-04",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-05-生气.webp",
+          "bytes": 25188,
+          "key": "仙骸有终-05-生气",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-06.webp",
+          "bytes": 24964,
+          "key": "仙骸有终-06",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-07.webp",
+          "bytes": 23574,
+          "key": "仙骸有终-07",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-08.webp",
+          "bytes": 21022,
+          "key": "仙骸有终-08",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-09-加油.webp",
+          "bytes": 24896,
+          "key": "仙骸有终-09-加油",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-10-兴奋.webp",
+          "bytes": 29826,
+          "key": "仙骸有终-10-兴奋",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-11-大哭.webp",
+          "bytes": 26180,
+          "key": "仙骸有终-11-大哭",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-12.webp",
+          "bytes": 23184,
+          "key": "仙骸有终-12",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-13.webp",
+          "bytes": 23764,
+          "key": "仙骸有终-13",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-14.webp",
+          "bytes": 23564,
+          "key": "仙骸有终-14",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-15-犯困.webp",
+          "bytes": 24610,
+          "key": "仙骸有终-15-犯困",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/仙骸有终-16-唱歌.webp",
+          "bytes": 33598,
+          "key": "仙骸有终-16-唱歌",
+          "cat": "仙骸有终"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-01-唱歌.webp",
+          "bytes": 26382,
+          "key": "假如在午夜入梦-01-唱歌",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-02-爱心.webp",
+          "bytes": 24180,
+          "key": "假如在午夜入梦-02-爱心",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-03.webp",
+          "bytes": 25894,
+          "key": "假如在午夜入梦-03",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-04.webp",
+          "bytes": 25944,
+          "key": "假如在午夜入梦-04",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-05.webp",
+          "bytes": 24254,
+          "key": "假如在午夜入梦-05",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-06.webp",
+          "bytes": 27646,
+          "key": "假如在午夜入梦-06",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-07-生气.webp",
+          "bytes": 27754,
+          "key": "假如在午夜入梦-07-生气",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-08.webp",
+          "bytes": 16498,
+          "key": "假如在午夜入梦-08",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-09-庆祝.webp",
+          "bytes": 24340,
+          "key": "假如在午夜入梦-09-庆祝",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-10.webp",
+          "bytes": 11920,
+          "key": "假如在午夜入梦-10",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-11-开心.webp",
+          "bytes": 22674,
+          "key": "假如在午夜入梦-11-开心",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-12.webp",
+          "bytes": 23776,
+          "key": "假如在午夜入梦-12",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-13-点赞.webp",
+          "bytes": 22856,
+          "key": "假如在午夜入梦-13-点赞",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-14-点赞.webp",
+          "bytes": 19020,
+          "key": "假如在午夜入梦-14-点赞",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-15-疑惑.webp",
+          "bytes": 25558,
+          "key": "假如在午夜入梦-15-疑惑",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/假如在午夜入梦-16-干杯.webp",
+          "bytes": 24058,
+          "key": "假如在午夜入梦-16-干杯",
+          "cat": "假如在午夜入梦"
+        },
+        {
+          "path": "emotes/再创世的凯歌-01.webp",
+          "bytes": 28264,
+          "key": "再创世的凯歌-01",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-02.webp",
+          "bytes": 19630,
+          "key": "再创世的凯歌-02",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-03-疑惑.webp",
+          "bytes": 24546,
+          "key": "再创世的凯歌-03-疑惑",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-04.webp",
+          "bytes": 25086,
+          "key": "再创世的凯歌-04",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-05-惬意.webp",
+          "bytes": 26280,
+          "key": "再创世的凯歌-05-惬意",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-06-生气.webp",
+          "bytes": 26452,
+          "key": "再创世的凯歌-06-生气",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-07.webp",
+          "bytes": 25698,
+          "key": "再创世的凯歌-07",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-08-微笑.webp",
+          "bytes": 28256,
+          "key": "再创世的凯歌-08-微笑",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-09.webp",
+          "bytes": 22842,
+          "key": "再创世的凯歌-09",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-10.webp",
+          "bytes": 22038,
+          "key": "再创世的凯歌-10",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-11.webp",
+          "bytes": 20752,
+          "key": "再创世的凯歌-11",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-12.webp",
+          "bytes": 18536,
+          "key": "再创世的凯歌-12",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-13-生气.webp",
+          "bytes": 24144,
+          "key": "再创世的凯歌-13-生气",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-14-疑惑.webp",
+          "bytes": 20034,
+          "key": "再创世的凯歌-14-疑惑",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-15-开心.webp",
+          "bytes": 22770,
+          "key": "再创世的凯歌-15-开心",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再创世的凯歌-16-大哭.webp",
+          "bytes": 22230,
+          "key": "再创世的凯歌-16-大哭",
+          "cat": "再创世的凯歌"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-01-微笑.webp",
+          "bytes": 25668,
+          "key": "再见匹诺康尼-01-微笑",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-02-惊讶.webp",
+          "bytes": 25022,
+          "key": "再见匹诺康尼-02-惊讶",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-03-微笑.webp",
+          "bytes": 23666,
+          "key": "再见匹诺康尼-03-微笑",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-04.webp",
+          "bytes": 26308,
+          "key": "再见匹诺康尼-04",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-05-眨眼.webp",
+          "bytes": 23172,
+          "key": "再见匹诺康尼-05-眨眼",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-06-爱心.webp",
+          "bytes": 23194,
+          "key": "再见匹诺康尼-06-爱心",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-07.webp",
+          "bytes": 29372,
+          "key": "再见匹诺康尼-07",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-08-送花.webp",
+          "bytes": 24492,
+          "key": "再见匹诺康尼-08-送花",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-09-睡觉.webp",
+          "bytes": 18498,
+          "key": "再见匹诺康尼-09-睡觉",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-10.webp",
+          "bytes": 23414,
+          "key": "再见匹诺康尼-10",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-11.webp",
+          "bytes": 22048,
+          "key": "再见匹诺康尼-11",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-12.webp",
+          "bytes": 23702,
+          "key": "再见匹诺康尼-12",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-13-庆祝.webp",
+          "bytes": 22838,
+          "key": "再见匹诺康尼-13-庆祝",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-14-生气.webp",
+          "bytes": 21502,
+          "key": "再见匹诺康尼-14-生气",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-15-疑惑.webp",
+          "bytes": 20956,
+          "key": "再见匹诺康尼-15-疑惑",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/再见匹诺康尼-16-睡觉.webp",
+          "bytes": 20636,
+          "key": "再见匹诺康尼-16-睡觉",
+          "cat": "再见匹诺康尼"
+        },
+        {
+          "path": "emotes/冬梦激醒-01.webp",
+          "bytes": 22658,
+          "key": "冬梦激醒-01",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-02-震惊.webp",
+          "bytes": 20734,
+          "key": "冬梦激醒-02-震惊",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-03.webp",
+          "bytes": 36518,
+          "key": "冬梦激醒-03",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-04-助威.webp",
+          "bytes": 27670,
+          "key": "冬梦激醒-04-助威",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-05-无语.webp",
+          "bytes": 24954,
+          "key": "冬梦激醒-05-无语",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-06.webp",
+          "bytes": 26244,
+          "key": "冬梦激醒-06",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-07.webp",
+          "bytes": 26920,
+          "key": "冬梦激醒-07",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-08.webp",
+          "bytes": 29722,
+          "key": "冬梦激醒-08",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-09.webp",
+          "bytes": 31536,
+          "key": "冬梦激醒-09",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-10-庆祝.webp",
+          "bytes": 32206,
+          "key": "冬梦激醒-10-庆祝",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-11.webp",
+          "bytes": 26322,
+          "key": "冬梦激醒-11",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-12.webp",
+          "bytes": 28640,
+          "key": "冬梦激醒-12",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-13.webp",
+          "bytes": 24978,
+          "key": "冬梦激醒-13",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-14-干饭.webp",
+          "bytes": 23022,
+          "key": "冬梦激醒-14-干饭",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-15.webp",
+          "bytes": 29472,
+          "key": "冬梦激醒-15",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/冬梦激醒-16-开心.webp",
+          "bytes": 25172,
+          "key": "冬梦激醒-16-开心",
+          "cat": "冬梦激醒"
+        },
+        {
+          "path": "emotes/在第八日启程-01-开心.webp",
+          "bytes": 26828,
+          "key": "在第八日启程-01-开心",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-02.webp",
+          "bytes": 26656,
+          "key": "在第八日启程-02",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-03-生气.webp",
+          "bytes": 28108,
+          "key": "在第八日启程-03-生气",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-04.webp",
+          "bytes": 27092,
+          "key": "在第八日启程-04",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-05.webp",
+          "bytes": 17802,
+          "key": "在第八日启程-05",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-06-微笑.webp",
+          "bytes": 20418,
+          "key": "在第八日启程-06-微笑",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-07-惊讶.webp",
+          "bytes": 23604,
+          "key": "在第八日启程-07-惊讶",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-08.webp",
+          "bytes": 25428,
+          "key": "在第八日启程-08",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-09.webp",
+          "bytes": 26534,
+          "key": "在第八日启程-09",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-10-星星眼.webp",
+          "bytes": 18944,
+          "key": "在第八日启程-10-星星眼",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-11.webp",
+          "bytes": 24850,
+          "key": "在第八日启程-11",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-12.webp",
+          "bytes": 24780,
+          "key": "在第八日启程-12",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-13.webp",
+          "bytes": 20296,
+          "key": "在第八日启程-13",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-14-送花.webp",
+          "bytes": 25586,
+          "key": "在第八日启程-14-送花",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-15.webp",
+          "bytes": 22754,
+          "key": "在第八日启程-15",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在第八日启程-16-干饭.webp",
+          "bytes": 21742,
+          "key": "在第八日启程-16-干饭",
+          "cat": "在第八日启程"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-01-疑惑.webp",
+          "bytes": 24216,
+          "key": "在黎明升起时坠落-01-疑惑",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-02-挥手.webp",
+          "bytes": 25120,
+          "key": "在黎明升起时坠落-02-挥手",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-03-惊讶.webp",
+          "bytes": 22778,
+          "key": "在黎明升起时坠落-03-惊讶",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-04-喝饮料.webp",
+          "bytes": 22164,
+          "key": "在黎明升起时坠落-04-喝饮料",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-05-大哭.webp",
+          "bytes": 21896,
+          "key": "在黎明升起时坠落-05-大哭",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-06-开心.webp",
+          "bytes": 23588,
+          "key": "在黎明升起时坠落-06-开心",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-07-睡觉.webp",
+          "bytes": 20058,
+          "key": "在黎明升起时坠落-07-睡觉",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-08.webp",
+          "bytes": 25582,
+          "key": "在黎明升起时坠落-08",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-09.webp",
+          "bytes": 25354,
+          "key": "在黎明升起时坠落-09",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-10-爱心.webp",
+          "bytes": 21666,
+          "key": "在黎明升起时坠落-10-爱心",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-11.webp",
+          "bytes": 22450,
+          "key": "在黎明升起时坠落-11",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-12.webp",
+          "bytes": 25580,
+          "key": "在黎明升起时坠落-12",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-13-无语.webp",
+          "bytes": 28066,
+          "key": "在黎明升起时坠落-13-无语",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-14-干饭.webp",
+          "bytes": 24102,
+          "key": "在黎明升起时坠落-14-干饭",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-15.webp",
+          "bytes": 27712,
+          "key": "在黎明升起时坠落-15",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/在黎明升起时坠落-16-生气.webp",
+          "bytes": 24000,
+          "key": "在黎明升起时坠落-16-生气",
+          "cat": "在黎明升起时坠落"
+        },
+        {
+          "path": "emotes/垃圾桶-点赞.webp",
+          "bytes": 13252,
+          "key": "垃圾桶-点赞",
+          "cat": "垃圾桶"
+        },
+        {
+          "path": "emotes/天镜映劫尘-01.webp",
+          "bytes": 25504,
+          "key": "天镜映劫尘-01",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-02.webp",
+          "bytes": 28576,
+          "key": "天镜映劫尘-02",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-03.webp",
+          "bytes": 25380,
+          "key": "天镜映劫尘-03",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-04-无语.webp",
+          "bytes": 24254,
+          "key": "天镜映劫尘-04-无语",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-05.webp",
+          "bytes": 37724,
+          "key": "天镜映劫尘-05",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-06.webp",
+          "bytes": 38468,
+          "key": "天镜映劫尘-06",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-07.webp",
+          "bytes": 34366,
+          "key": "天镜映劫尘-07",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-08-生气.webp",
+          "bytes": 34526,
+          "key": "天镜映劫尘-08-生气",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-09-委屈.webp",
+          "bytes": 30884,
+          "key": "天镜映劫尘-09-委屈",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-10-大哭.webp",
+          "bytes": 28826,
+          "key": "天镜映劫尘-10-大哭",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-11-干饭.webp",
+          "bytes": 26018,
+          "key": "天镜映劫尘-11-干饭",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-12-委屈.webp",
+          "bytes": 28072,
+          "key": "天镜映劫尘-12-委屈",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-13-购物.webp",
+          "bytes": 25708,
+          "key": "天镜映劫尘-13-购物",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-14.webp",
+          "bytes": 27692,
+          "key": "天镜映劫尘-14",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-15.webp",
+          "bytes": 25732,
+          "key": "天镜映劫尘-15",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/天镜映劫尘-16.webp",
+          "bytes": 25964,
+          "key": "天镜映劫尘-16",
+          "cat": "天镜映劫尘"
+        },
+        {
+          "path": "emotes/姬子-微笑.webp",
+          "bytes": 26716,
+          "key": "姬子-微笑",
+          "cat": "姬子"
+        },
+        {
+          "path": "emotes/展馆第4弹-01-开枪.webp",
+          "bytes": 20614,
+          "key": "展馆第4弹-01-开枪",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-02-生气.webp",
+          "bytes": 21040,
+          "key": "展馆第4弹-02-生气",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-03-犯困.webp",
+          "bytes": 22482,
+          "key": "展馆第4弹-03-犯困",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-04-无语.webp",
+          "bytes": 20942,
+          "key": "展馆第4弹-04-无语",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-05-喝茶.webp",
+          "bytes": 20854,
+          "key": "展馆第4弹-05-喝茶",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-06.webp",
+          "bytes": 17858,
+          "key": "展馆第4弹-06",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-07-写字.webp",
+          "bytes": 21984,
+          "key": "展馆第4弹-07-写字",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-08-微笑.webp",
+          "bytes": 19350,
+          "key": "展馆第4弹-08-微笑",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-09-点赞.webp",
+          "bytes": 21132,
+          "key": "展馆第4弹-09-点赞",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-10.webp",
+          "bytes": 24744,
+          "key": "展馆第4弹-10",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-11.webp",
+          "bytes": 23830,
+          "key": "展馆第4弹-11",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-12-喝饮料.webp",
+          "bytes": 25124,
+          "key": "展馆第4弹-12-喝饮料",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-13-震惊.webp",
+          "bytes": 21400,
+          "key": "展馆第4弹-13-震惊",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-14-爱心.webp",
+          "bytes": 19850,
+          "key": "展馆第4弹-14-爱心",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-15-崩溃.webp",
+          "bytes": 25424,
+          "key": "展馆第4弹-15-崩溃",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第4弹-16.webp",
+          "bytes": 16562,
+          "key": "展馆第4弹-16",
+          "cat": "展馆第4弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-01-晕.webp",
+          "bytes": 13566,
+          "key": "展馆第5弹-01-晕",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-02-震惊.webp",
+          "bytes": 16620,
+          "key": "展馆第5弹-02-震惊",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-03-大笑.webp",
+          "bytes": 13064,
+          "key": "展馆第5弹-03-大笑",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-04-生气.webp",
+          "bytes": 14874,
+          "key": "展馆第5弹-04-生气",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-05.webp",
+          "bytes": 14776,
+          "key": "展馆第5弹-05",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-06-疑惑.webp",
+          "bytes": 15824,
+          "key": "展馆第5弹-06-疑惑",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-07-星星眼.webp",
+          "bytes": 14384,
+          "key": "展馆第5弹-07-星星眼",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-08-生气.webp",
+          "bytes": 13940,
+          "key": "展馆第5弹-08-生气",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-09-无语.webp",
+          "bytes": 10710,
+          "key": "展馆第5弹-09-无语",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-10-睡觉.webp",
+          "bytes": 13280,
+          "key": "展馆第5弹-10-睡觉",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-11-干饭.webp",
+          "bytes": 14068,
+          "key": "展馆第5弹-11-干饭",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-12-爱心.webp",
+          "bytes": 16346,
+          "key": "展馆第5弹-12-爱心",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-13.webp",
+          "bytes": 14158,
+          "key": "展馆第5弹-13",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-14-大哭.webp",
+          "bytes": 16830,
+          "key": "展馆第5弹-14-大哭",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-15-累趴.webp",
+          "bytes": 16902,
+          "key": "展馆第5弹-15-累趴",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/展馆第5弹-16.webp",
+          "bytes": 16590,
+          "key": "展馆第5弹-16",
+          "cat": "展馆第5弹"
+        },
+        {
+          "path": "emotes/帕姆-含泪点赞.webp",
+          "bytes": 28526,
+          "key": "帕姆-含泪点赞",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-天使.webp",
+          "bytes": 27208,
+          "key": "帕姆-天使",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-干饭.webp",
+          "bytes": 26894,
+          "key": "帕姆-干饭",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-惊喜.webp",
+          "bytes": 31952,
+          "key": "帕姆-惊喜",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-惬意.webp",
+          "bytes": 27328,
+          "key": "帕姆-惬意",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-打扫.webp",
+          "bytes": 25136,
+          "key": "帕姆-打扫",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-打招呼.webp",
+          "bytes": 28812,
+          "key": "帕姆-打招呼",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-晕了.webp",
+          "bytes": 23878,
+          "key": "帕姆-晕了",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-生气.webp",
+          "bytes": 26232,
+          "key": "帕姆-生气",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-疑惑.webp",
+          "bytes": 21940,
+          "key": "帕姆-疑惑",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-确认.webp",
+          "bytes": 24764,
+          "key": "帕姆-确认",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-累趴.webp",
+          "bytes": 24206,
+          "key": "帕姆-累趴",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-讲课.webp",
+          "bytes": 25752,
+          "key": "帕姆-讲课",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-调查.webp",
+          "bytes": 26934,
+          "key": "帕姆-调查",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-道歉.webp",
+          "bytes": 23398,
+          "key": "帕姆-道歉",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆-震惊.webp",
+          "bytes": 25432,
+          "key": "帕姆-震惊",
+          "cat": "帕姆"
+        },
+        {
+          "path": "emotes/帕姆驾到-01-拜年.gif",
+          "bytes": 222651,
+          "key": "帕姆驾到-01-拜年",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-02-放鞭炮.gif",
+          "bytes": 458181,
+          "key": "帕姆驾到-02-放鞭炮",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-03-红包.gif",
+          "bytes": 274511,
+          "key": "帕姆驾到-03-红包",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-04-点鞭炮.gif",
+          "bytes": 268505,
+          "key": "帕姆驾到-04-点鞭炮",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-05-干饭.gif",
+          "bytes": 471721,
+          "key": "帕姆驾到-05-干饭",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-06-发财.gif",
+          "bytes": 246954,
+          "key": "帕姆驾到-06-发财",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-07-送福.gif",
+          "bytes": 324008,
+          "key": "帕姆驾到-07-送福",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-08.gif",
+          "bytes": 245995,
+          "key": "帕姆驾到-08",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-09.gif",
+          "bytes": 98177,
+          "key": "帕姆驾到-09",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-10-惊喜.gif",
+          "bytes": 302077,
+          "key": "帕姆驾到-10-惊喜",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-11-微笑.gif",
+          "bytes": 291987,
+          "key": "帕姆驾到-11-微笑",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-12-晕.gif",
+          "bytes": 252085,
+          "key": "帕姆驾到-12-晕",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-13-年夜饭.gif",
+          "bytes": 299971,
+          "key": "帕姆驾到-13-年夜饭",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-14.gif",
+          "bytes": 712768,
+          "key": "帕姆驾到-14",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-15.gif",
+          "bytes": 238398,
+          "key": "帕姆驾到-15",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/帕姆驾到-16.gif",
+          "bytes": 205062,
+          "key": "帕姆驾到-16",
+          "cat": "帕姆驾到"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-01.webp",
+          "bytes": 20420,
+          "key": "庸与神的冠冕-01",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-02.webp",
+          "bytes": 26494,
+          "key": "庸与神的冠冕-02",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-03-疑惑.webp",
+          "bytes": 25568,
+          "key": "庸与神的冠冕-03-疑惑",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-04-无语.webp",
+          "bytes": 20856,
+          "key": "庸与神的冠冕-04-无语",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-05.webp",
+          "bytes": 23486,
+          "key": "庸与神的冠冕-05",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-06.webp",
+          "bytes": 23220,
+          "key": "庸与神的冠冕-06",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-07.webp",
+          "bytes": 28274,
+          "key": "庸与神的冠冕-07",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-08-石化.webp",
+          "bytes": 20504,
+          "key": "庸与神的冠冕-08-石化",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-09-生气.webp",
+          "bytes": 19014,
+          "key": "庸与神的冠冕-09-生气",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-10.webp",
+          "bytes": 18580,
+          "key": "庸与神的冠冕-10",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-11-震惊.webp",
+          "bytes": 21484,
+          "key": "庸与神的冠冕-11-震惊",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-12-喝饮料.webp",
+          "bytes": 20934,
+          "key": "庸与神的冠冕-12-喝饮料",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-13-卖萌.webp",
+          "bytes": 20312,
+          "key": "庸与神的冠冕-13-卖萌",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-14.webp",
+          "bytes": 18828,
+          "key": "庸与神的冠冕-14",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-15-惬意.webp",
+          "bytes": 21414,
+          "key": "庸与神的冠冕-15-惬意",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/庸与神的冠冕-16.webp",
+          "bytes": 20816,
+          "key": "庸与神的冠冕-16",
+          "cat": "庸与神的冠冕"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-01-开心.webp",
+          "bytes": 24074,
+          "key": "明霄竞武试锋芒-01-开心",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-02.webp",
+          "bytes": 25046,
+          "key": "明霄竞武试锋芒-02",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-03-委屈.webp",
+          "bytes": 19160,
+          "key": "明霄竞武试锋芒-03-委屈",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-04-生气.webp",
+          "bytes": 23864,
+          "key": "明霄竞武试锋芒-04-生气",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-05-眨眼.webp",
+          "bytes": 22764,
+          "key": "明霄竞武试锋芒-05-眨眼",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-06.webp",
+          "bytes": 26468,
+          "key": "明霄竞武试锋芒-06",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-07.webp",
+          "bytes": 26346,
+          "key": "明霄竞武试锋芒-07",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-08-点赞.webp",
+          "bytes": 27656,
+          "key": "明霄竞武试锋芒-08-点赞",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-09-兴奋.webp",
+          "bytes": 26574,
+          "key": "明霄竞武试锋芒-09-兴奋",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-10-疑惑.webp",
+          "bytes": 22834,
+          "key": "明霄竞武试锋芒-10-疑惑",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-11-疲惫.webp",
+          "bytes": 23116,
+          "key": "明霄竞武试锋芒-11-疲惫",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-12-大哭.webp",
+          "bytes": 25606,
+          "key": "明霄竞武试锋芒-12-大哭",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-13-干饭.webp",
+          "bytes": 23930,
+          "key": "明霄竞武试锋芒-13-干饭",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-14.webp",
+          "bytes": 27516,
+          "key": "明霄竞武试锋芒-14",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-15-委屈.webp",
+          "bytes": 23554,
+          "key": "明霄竞武试锋芒-15-委屈",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/明霄竞武试锋芒-16.webp",
+          "bytes": 23058,
+          "key": "明霄竞武试锋芒-16",
+          "cat": "明霄竞武试锋芒"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-01-疑惑.webp",
+          "bytes": 25794,
+          "key": "月升之前与兽共舞-01-疑惑",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-02-吃糖.webp",
+          "bytes": 27278,
+          "key": "月升之前与兽共舞-02-吃糖",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-03-微笑.webp",
+          "bytes": 25746,
+          "key": "月升之前与兽共舞-03-微笑",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-04-慌张.webp",
+          "bytes": 26498,
+          "key": "月升之前与兽共舞-04-慌张",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-05-慌张.webp",
+          "bytes": 22666,
+          "key": "月升之前与兽共舞-05-慌张",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-06-庆祝.webp",
+          "bytes": 19218,
+          "key": "月升之前与兽共舞-06-庆祝",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-07-助威.webp",
+          "bytes": 24014,
+          "key": "月升之前与兽共舞-07-助威",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/月升之前与兽共舞-08-开心.webp",
+          "bytes": 25100,
+          "key": "月升之前与兽共舞-08-开心",
+          "cat": "月升之前与兽共舞"
+        },
+        {
+          "path": "emotes/杰帕德-干杯.webp",
+          "bytes": 20970,
+          "key": "杰帕德-干杯",
+          "cat": "杰帕德"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-01.webp",
+          "bytes": 24768,
+          "key": "毗乃昆尼末法世记-01",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-02-大哭.webp",
+          "bytes": 26972,
+          "key": "毗乃昆尼末法世记-02-大哭",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-03.webp",
+          "bytes": 28282,
+          "key": "毗乃昆尼末法世记-03",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-04.webp",
+          "bytes": 26422,
+          "key": "毗乃昆尼末法世记-04",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-05-开心.webp",
+          "bytes": 27626,
+          "key": "毗乃昆尼末法世记-05-开心",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-06.webp",
+          "bytes": 27402,
+          "key": "毗乃昆尼末法世记-06",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-07-干饭.webp",
+          "bytes": 17656,
+          "key": "毗乃昆尼末法世记-07-干饭",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-08.webp",
+          "bytes": 21078,
+          "key": "毗乃昆尼末法世记-08",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-09.webp",
+          "bytes": 23722,
+          "key": "毗乃昆尼末法世记-09",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-10.webp",
+          "bytes": 19892,
+          "key": "毗乃昆尼末法世记-10",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-11.webp",
+          "bytes": 23932,
+          "key": "毗乃昆尼末法世记-11",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-12.webp",
+          "bytes": 23684,
+          "key": "毗乃昆尼末法世记-12",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-13-生气.webp",
+          "bytes": 24630,
+          "key": "毗乃昆尼末法世记-13-生气",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-14.webp",
+          "bytes": 21664,
+          "key": "毗乃昆尼末法世记-14",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-15.webp",
+          "bytes": 24930,
+          "key": "毗乃昆尼末法世记-15",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/毗乃昆尼末法世记-16-震惊.webp",
+          "bytes": 22550,
+          "key": "毗乃昆尼末法世记-16-震惊",
+          "cat": "毗乃昆尼末法世记"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-01-震惊.webp",
+          "bytes": 26250,
+          "key": "满月是神不在的时间-01-震惊",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-02-开心.webp",
+          "bytes": 29168,
+          "key": "满月是神不在的时间-02-开心",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-03.webp",
+          "bytes": 28606,
+          "key": "满月是神不在的时间-03",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-04.webp",
+          "bytes": 24742,
+          "key": "满月是神不在的时间-04",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-05.webp",
+          "bytes": 26562,
+          "key": "满月是神不在的时间-05",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-06-大哭.webp",
+          "bytes": 27716,
+          "key": "满月是神不在的时间-06-大哭",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-07-开心.webp",
+          "bytes": 29216,
+          "key": "满月是神不在的时间-07-开心",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-08.webp",
+          "bytes": 29574,
+          "key": "满月是神不在的时间-08",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-15-得意.webp",
+          "bytes": 20638,
+          "key": "满月是神不在的时间-15-得意",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/满月是神不在的时间-16.webp",
+          "bytes": 21478,
+          "key": "满月是神不在的时间-16",
+          "cat": "满月是神不在的时间"
+        },
+        {
+          "path": "emotes/漫游测试篇-03-俏皮.webp",
+          "bytes": 27322,
+          "key": "漫游测试篇-03-俏皮",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-04-兴奋.webp",
+          "bytes": 26918,
+          "key": "漫游测试篇-04-兴奋",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-05-大哭.webp",
+          "bytes": 25748,
+          "key": "漫游测试篇-05-大哭",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-06-擦汗.webp",
+          "bytes": 24968,
+          "key": "漫游测试篇-06-擦汗",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-08-疑惑.webp",
+          "bytes": 27354,
+          "key": "漫游测试篇-08-疑惑",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-09-挥手.webp",
+          "bytes": 24742,
+          "key": "漫游测试篇-09-挥手",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-10-平静.webp",
+          "bytes": 26452,
+          "key": "漫游测试篇-10-平静",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-12-比OK.webp",
+          "bytes": 29074,
+          "key": "漫游测试篇-12-比OK",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-13-抱抱.webp",
+          "bytes": 24344,
+          "key": "漫游测试篇-13-抱抱",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-14.webp",
+          "bytes": 30538,
+          "key": "漫游测试篇-14",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-15-摇铃.webp",
+          "bytes": 26472,
+          "key": "漫游测试篇-15-摇铃",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/漫游测试篇-16.webp",
+          "bytes": 24974,
+          "key": "漫游测试篇-16",
+          "cat": "漫游测试篇"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-01.webp",
+          "bytes": 25342,
+          "key": "狂热奔向深渊-01",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-02-委屈.webp",
+          "bytes": 26472,
+          "key": "狂热奔向深渊-02-委屈",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-03.webp",
+          "bytes": 24310,
+          "key": "狂热奔向深渊-03",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-04.webp",
+          "bytes": 23210,
+          "key": "狂热奔向深渊-04",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-05.webp",
+          "bytes": 23420,
+          "key": "狂热奔向深渊-05",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-06.webp",
+          "bytes": 25282,
+          "key": "狂热奔向深渊-06",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-07-喝饮料.webp",
+          "bytes": 26810,
+          "key": "狂热奔向深渊-07-喝饮料",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-08-兴奋.webp",
+          "bytes": 28996,
+          "key": "狂热奔向深渊-08-兴奋",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-09-无奈.webp",
+          "bytes": 23858,
+          "key": "狂热奔向深渊-09-无奈",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-10.webp",
+          "bytes": 21756,
+          "key": "狂热奔向深渊-10",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-11-干饭.webp",
+          "bytes": 22668,
+          "key": "狂热奔向深渊-11-干饭",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-12.webp",
+          "bytes": 33250,
+          "key": "狂热奔向深渊-12",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-13-挥手.webp",
+          "bytes": 22590,
+          "key": "狂热奔向深渊-13-挥手",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-14.webp",
+          "bytes": 19622,
+          "key": "狂热奔向深渊-14",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-15.webp",
+          "bytes": 33454,
+          "key": "狂热奔向深渊-15",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/狂热奔向深渊-16-冷汗.webp",
+          "bytes": 20458,
+          "key": "狂热奔向深渊-16-冷汗",
+          "cat": "狂热奔向深渊"
+        },
+        {
+          "path": "emotes/献给破晓的失控-01.webp",
+          "bytes": 28668,
+          "key": "献给破晓的失控-01",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-02-泡泡糖.webp",
+          "bytes": 26066,
+          "key": "献给破晓的失控-02-泡泡糖",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-03.webp",
+          "bytes": 27186,
+          "key": "献给破晓的失控-03",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-04-震惊.webp",
+          "bytes": 23038,
+          "key": "献给破晓的失控-04-震惊",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-05-眨眼.webp",
+          "bytes": 26176,
+          "key": "献给破晓的失控-05-眨眼",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-06-点赞.webp",
+          "bytes": 26700,
+          "key": "献给破晓的失控-06-点赞",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-07-生气.webp",
+          "bytes": 27444,
+          "key": "献给破晓的失控-07-生气",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-08-疑惑.webp",
+          "bytes": 25408,
+          "key": "献给破晓的失控-08-疑惑",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-09.webp",
+          "bytes": 29550,
+          "key": "献给破晓的失控-09",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-10.webp",
+          "bytes": 22154,
+          "key": "献给破晓的失控-10",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-11-冷汗.webp",
+          "bytes": 23740,
+          "key": "献给破晓的失控-11-冷汗",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-12.webp",
+          "bytes": 23576,
+          "key": "献给破晓的失控-12",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-13.webp",
+          "bytes": 21976,
+          "key": "献给破晓的失控-13",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-14-惊讶.webp",
+          "bytes": 19150,
+          "key": "献给破晓的失控-14-惊讶",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-15-疑惑.webp",
+          "bytes": 16434,
+          "key": "献给破晓的失控-15-疑惑",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/献给破晓的失控-16.webp",
+          "bytes": 23154,
+          "key": "献给破晓的失控-16",
+          "cat": "献给破晓的失控"
+        },
+        {
+          "path": "emotes/玫瑰-送花.webp",
+          "bytes": 25848,
+          "key": "玫瑰-送花",
+          "cat": "玫瑰"
+        },
+        {
+          "path": "emotes/瓦尔特-惬意.webp",
+          "bytes": 21258,
+          "key": "瓦尔特-惬意",
+          "cat": "瓦尔特"
+        },
+        {
+          "path": "emotes/短信表情-不屑.webp",
+          "bytes": 16622,
+          "key": "短信表情-不屑",
+          "cat": "短信表情"
+        },
+        {
+          "path": "emotes/短信表情-捂肚子.webp",
+          "bytes": 17568,
+          "key": "短信表情-捂肚子",
+          "cat": "短信表情"
+        },
+        {
+          "path": "emotes/短信表情-红妆.webp",
+          "bytes": 26806,
+          "key": "短信表情-红妆",
+          "cat": "短信表情"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-01-惊讶.webp",
+          "bytes": 24864,
+          "key": "碧羽飞黄射天狼-01-惊讶",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-02.webp",
+          "bytes": 26572,
+          "key": "碧羽飞黄射天狼-02",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-03-生气.webp",
+          "bytes": 24082,
+          "key": "碧羽飞黄射天狼-03-生气",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-04.webp",
+          "bytes": 22248,
+          "key": "碧羽飞黄射天狼-04",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-05-惬意.webp",
+          "bytes": 22442,
+          "key": "碧羽飞黄射天狼-05-惬意",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-06.webp",
+          "bytes": 23282,
+          "key": "碧羽飞黄射天狼-06",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-07-微笑.webp",
+          "bytes": 24766,
+          "key": "碧羽飞黄射天狼-07-微笑",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-08-点赞.webp",
+          "bytes": 22148,
+          "key": "碧羽飞黄射天狼-08-点赞",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-09-无语.webp",
+          "bytes": 19956,
+          "key": "碧羽飞黄射天狼-09-无语",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-10-震惊.webp",
+          "bytes": 20636,
+          "key": "碧羽飞黄射天狼-10-震惊",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-11.webp",
+          "bytes": 23152,
+          "key": "碧羽飞黄射天狼-11",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-12-生气.webp",
+          "bytes": 24936,
+          "key": "碧羽飞黄射天狼-12-生气",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-13-冷汗.webp",
+          "bytes": 15112,
+          "key": "碧羽飞黄射天狼-13-冷汗",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-14-睡觉.webp",
+          "bytes": 22894,
+          "key": "碧羽飞黄射天狼-14-睡觉",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-15-生气.webp",
+          "bytes": 25034,
+          "key": "碧羽飞黄射天狼-15-生气",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/碧羽飞黄射天狼-16-唱歌.webp",
+          "bytes": 18334,
+          "key": "碧羽飞黄射天狼-16-唱歌",
+          "cat": "碧羽飞黄射天狼"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-01-唱歌.webp",
+          "bytes": 29060,
+          "key": "等醒来再哭泣-01-唱歌",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-02-开心.webp",
+          "bytes": 25614,
+          "key": "等醒来再哭泣-02-开心",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-03-惊讶.webp",
+          "bytes": 23826,
+          "key": "等醒来再哭泣-03-惊讶",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-04.webp",
+          "bytes": 21958,
+          "key": "等醒来再哭泣-04",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-05-震惊.webp",
+          "bytes": 28080,
+          "key": "等醒来再哭泣-05-震惊",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-06.webp",
+          "bytes": 22430,
+          "key": "等醒来再哭泣-06",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-07-无语.webp",
+          "bytes": 24518,
+          "key": "等醒来再哭泣-07-无语",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-08-点赞.webp",
+          "bytes": 21866,
+          "key": "等醒来再哭泣-08-点赞",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-09.webp",
+          "bytes": 25338,
+          "key": "等醒来再哭泣-09",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-10.webp",
+          "bytes": 23972,
+          "key": "等醒来再哭泣-10",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-11.webp",
+          "bytes": 22870,
+          "key": "等醒来再哭泣-11",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-12.webp",
+          "bytes": 18198,
+          "key": "等醒来再哭泣-12",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-13-开心.webp",
+          "bytes": 23624,
+          "key": "等醒来再哭泣-13-开心",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-14-得意.webp",
+          "bytes": 20058,
+          "key": "等醒来再哭泣-14-得意",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-15-生日.webp",
+          "bytes": 24416,
+          "key": "等醒来再哭泣-15-生日",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/等醒来再哭泣-16.webp",
+          "bytes": 16444,
+          "key": "等醒来再哭泣-16",
+          "cat": "等醒来再哭泣"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-01.webp",
+          "bytes": 24556,
+          "key": "记忆是梦的开场白-01",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-02.webp",
+          "bytes": 21960,
+          "key": "记忆是梦的开场白-02",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-03.webp",
+          "bytes": 22318,
+          "key": "记忆是梦的开场白-03",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-04-眨眼.webp",
+          "bytes": 23742,
+          "key": "记忆是梦的开场白-04-眨眼",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-05.webp",
+          "bytes": 23100,
+          "key": "记忆是梦的开场白-05",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-06-星星眼.webp",
+          "bytes": 21098,
+          "key": "记忆是梦的开场白-06-星星眼",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-07-生气.webp",
+          "bytes": 19040,
+          "key": "记忆是梦的开场白-07-生气",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-08.webp",
+          "bytes": 21358,
+          "key": "记忆是梦的开场白-08",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-09.webp",
+          "bytes": 22378,
+          "key": "记忆是梦的开场白-09",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-10-眨眼.webp",
+          "bytes": 18642,
+          "key": "记忆是梦的开场白-10-眨眼",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-11-干饭.webp",
+          "bytes": 18170,
+          "key": "记忆是梦的开场白-11-干饭",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-12.webp",
+          "bytes": 17314,
+          "key": "记忆是梦的开场白-12",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-13-唱歌.webp",
+          "bytes": 18736,
+          "key": "记忆是梦的开场白-13-唱歌",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-14-惊讶.webp",
+          "bytes": 19504,
+          "key": "记忆是梦的开场白-14-惊讶",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-15.webp",
+          "bytes": 21984,
+          "key": "记忆是梦的开场白-15",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/记忆是梦的开场白-16.webp",
+          "bytes": 20350,
+          "key": "记忆是梦的开场白-16",
+          "cat": "记忆是梦的开场白"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-01-微笑.webp",
+          "bytes": 30522,
+          "key": "走过安眠地的花丛-01-微笑",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-02.webp",
+          "bytes": 30450,
+          "key": "走过安眠地的花丛-02",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-03.webp",
+          "bytes": 28880,
+          "key": "走过安眠地的花丛-03",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-04.webp",
+          "bytes": 29156,
+          "key": "走过安眠地的花丛-04",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-05.webp",
+          "bytes": 29752,
+          "key": "走过安眠地的花丛-05",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-06.webp",
+          "bytes": 24974,
+          "key": "走过安眠地的花丛-06",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-07-疑惑.webp",
+          "bytes": 23232,
+          "key": "走过安眠地的花丛-07-疑惑",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-08.webp",
+          "bytes": 29060,
+          "key": "走过安眠地的花丛-08",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-09-委屈.webp",
+          "bytes": 27636,
+          "key": "走过安眠地的花丛-09-委屈",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-10-抱抱.webp",
+          "bytes": 27200,
+          "key": "走过安眠地的花丛-10-抱抱",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-11.webp",
+          "bytes": 28616,
+          "key": "走过安眠地的花丛-11",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-12-开心.webp",
+          "bytes": 29396,
+          "key": "走过安眠地的花丛-12-开心",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-13-大哭.webp",
+          "bytes": 26838,
+          "key": "走过安眠地的花丛-13-大哭",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-14.webp",
+          "bytes": 27828,
+          "key": "走过安眠地的花丛-14",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-15.webp",
+          "bytes": 27490,
+          "key": "走过安眠地的花丛-15",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/走过安眠地的花丛-16-生气.webp",
+          "bytes": 25660,
+          "key": "走过安眠地的花丛-16-生气",
+          "cat": "走过安眠地的花丛"
+        },
+        {
+          "path": "emotes/跃迁测试篇-01-睡觉.webp",
+          "bytes": 28352,
+          "key": "跃迁测试篇-01-睡觉",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-02.webp",
+          "bytes": 22952,
+          "key": "跃迁测试篇-02",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-03-干饭.webp",
+          "bytes": 30070,
+          "key": "跃迁测试篇-03-干饭",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-04-生气.webp",
+          "bytes": 24346,
+          "key": "跃迁测试篇-04-生气",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-05-拔剑.webp",
+          "bytes": 22654,
+          "key": "跃迁测试篇-05-拔剑",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-06.webp",
+          "bytes": 24126,
+          "key": "跃迁测试篇-06",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-07.webp",
+          "bytes": 20888,
+          "key": "跃迁测试篇-07",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-08-送花.webp",
+          "bytes": 25776,
+          "key": "跃迁测试篇-08-送花",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-09.webp",
+          "bytes": 22926,
+          "key": "跃迁测试篇-09",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-10-爱心.webp",
+          "bytes": 23762,
+          "key": "跃迁测试篇-10-爱心",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-11-晕.webp",
+          "bytes": 27110,
+          "key": "跃迁测试篇-11-晕",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-12-喝饮料.webp",
+          "bytes": 31158,
+          "key": "跃迁测试篇-12-喝饮料",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-13.webp",
+          "bytes": 20432,
+          "key": "跃迁测试篇-13",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-14-震惊.webp",
+          "bytes": 16722,
+          "key": "跃迁测试篇-14-震惊",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-15-吃瓜.webp",
+          "bytes": 22074,
+          "key": "跃迁测试篇-15-吃瓜",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/跃迁测试篇-16.webp",
+          "bytes": 19496,
+          "key": "跃迁测试篇-16",
+          "cat": "跃迁测试篇"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-01-大哭.webp",
+          "bytes": 35642,
+          "key": "迷离幻夜谈-01-大哭",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-02.webp",
+          "bytes": 19908,
+          "key": "迷离幻夜谈-02",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-03-慌张.webp",
+          "bytes": 28972,
+          "key": "迷离幻夜谈-03-慌张",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-04-委屈.webp",
+          "bytes": 32404,
+          "key": "迷离幻夜谈-04-委屈",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-05.webp",
+          "bytes": 27696,
+          "key": "迷离幻夜谈-05",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-06.webp",
+          "bytes": 22844,
+          "key": "迷离幻夜谈-06",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-07.webp",
+          "bytes": 26906,
+          "key": "迷离幻夜谈-07",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-08-微笑.webp",
+          "bytes": 22554,
+          "key": "迷离幻夜谈-08-微笑",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-09-生气.webp",
+          "bytes": 29772,
+          "key": "迷离幻夜谈-09-生气",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-10-无语.webp",
+          "bytes": 26544,
+          "key": "迷离幻夜谈-10-无语",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-11.webp",
+          "bytes": 28594,
+          "key": "迷离幻夜谈-11",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-12.webp",
+          "bytes": 21842,
+          "key": "迷离幻夜谈-12",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-13.webp",
+          "bytes": 25262,
+          "key": "迷离幻夜谈-13",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-14.webp",
+          "bytes": 21766,
+          "key": "迷离幻夜谈-14",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-15-震惊.webp",
+          "bytes": 25642,
+          "key": "迷离幻夜谈-15-震惊",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/迷离幻夜谈-16.webp",
+          "bytes": 29150,
+          "key": "迷离幻夜谈-16",
+          "cat": "迷离幻夜谈"
+        },
+        {
+          "path": "emotes/银狼-泡泡糖.webp",
+          "bytes": 27048,
+          "key": "银狼-泡泡糖",
+          "cat": "银狼"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-01-惊讶.webp",
+          "bytes": 26146,
+          "key": "门扉之启王座之终-01-惊讶",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-02-兴奋.webp",
+          "bytes": 27720,
+          "key": "门扉之启王座之终-02-兴奋",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-03-睡觉.webp",
+          "bytes": 22984,
+          "key": "门扉之启王座之终-03-睡觉",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-04.webp",
+          "bytes": 25940,
+          "key": "门扉之启王座之终-04",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-05-慌张.webp",
+          "bytes": 25766,
+          "key": "门扉之启王座之终-05-慌张",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-06-疑惑.webp",
+          "bytes": 26560,
+          "key": "门扉之启王座之终-06-疑惑",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-07-生气.webp",
+          "bytes": 24950,
+          "key": "门扉之启王座之终-07-生气",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-08-冷汗.webp",
+          "bytes": 26992,
+          "key": "门扉之启王座之终-08-冷汗",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-09.webp",
+          "bytes": 24954,
+          "key": "门扉之启王座之终-09",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-10-无语.webp",
+          "bytes": 27374,
+          "key": "门扉之启王座之终-10-无语",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-11-爱心.webp",
+          "bytes": 23880,
+          "key": "门扉之启王座之终-11-爱心",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-12-开心.webp",
+          "bytes": 26190,
+          "key": "门扉之启王座之终-12-开心",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-13-星星眼.webp",
+          "bytes": 24212,
+          "key": "门扉之启王座之终-13-星星眼",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-14-震惊.webp",
+          "bytes": 26112,
+          "key": "门扉之启王座之终-14-震惊",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-15.webp",
+          "bytes": 16852,
+          "key": "门扉之启王座之终-15",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/门扉之启王座之终-16-无语.webp",
+          "bytes": 14072,
+          "key": "门扉之启王座之终-16-无语",
+          "cat": "门扉之启王座之终"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-01-微笑.webp",
+          "bytes": 30528,
+          "key": "鸣笛于归寂之时-01-微笑",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-02.webp",
+          "bytes": 25522,
+          "key": "鸣笛于归寂之时-02",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-03-开心.webp",
+          "bytes": 28836,
+          "key": "鸣笛于归寂之时-03-开心",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-04-喝饮料.webp",
+          "bytes": 24264,
+          "key": "鸣笛于归寂之时-04-喝饮料",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-05.webp",
+          "bytes": 28908,
+          "key": "鸣笛于归寂之时-05",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-06.webp",
+          "bytes": 24736,
+          "key": "鸣笛于归寂之时-06",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-07.webp",
+          "bytes": 22170,
+          "key": "鸣笛于归寂之时-07",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-08-比OK.webp",
+          "bytes": 16690,
+          "key": "鸣笛于归寂之时-08-比OK",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-09-开心.webp",
+          "bytes": 28434,
+          "key": "鸣笛于归寂之时-09-开心",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-10.webp",
+          "bytes": 26452,
+          "key": "鸣笛于归寂之时-10",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-11.webp",
+          "bytes": 26806,
+          "key": "鸣笛于归寂之时-11",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-12.webp",
+          "bytes": 23694,
+          "key": "鸣笛于归寂之时-12",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-13.webp",
+          "bytes": 28880,
+          "key": "鸣笛于归寂之时-13",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-14.webp",
+          "bytes": 26590,
+          "key": "鸣笛于归寂之时-14",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-15-喝饮料.webp",
+          "bytes": 24584,
+          "key": "鸣笛于归寂之时-15-喝饮料",
+          "cat": "鸣笛于归寂之时"
+        },
+        {
+          "path": "emotes/鸣笛于归寂之时-16.webp",
+          "bytes": 26752,
+          "key": "鸣笛于归寂之时-16",
+          "cat": "鸣笛于归寂之时"
+        }
+      ]
+    }
+  ]
+}
